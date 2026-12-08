@@ -1,1 +1,294 @@
-{"sites": {}}
+{
+  "sites": {
+    "acj-international-realty": {
+      "change_count": 0,
+      "fingerprint": "b2ae158021ea",
+      "first_seen": "2026-12-08T08:46:30+00:00",
+      "mode": "listings",
+      "name": "ACJ International Realty",
+      "status": "watching",
+      "url": "https://www.acjinternationalrealty.com/affordable-re-rentals"
+    },
+    "affordable-living-nyc-hpd": {
+      "change_count": 0,
+      "fingerprint": "e4af4d19e90a",
+      "first_seen": "2026-12-08T08:46:30+00:00",
+      "mode": "listings",
+      "name": "Affordable Living NYC (HPD)",
+      "status": "watching",
+      "url": "https://sites.google.com/affordablelivingnyc.com/hpd/home"
+    },
+    "afny": {
+      "change_count": 0,
+      "fingerprint": "01ba4719c80b",
+      "first_seen": "2026-12-08T08:46:30+00:00",
+      "mode": "listings",
+      "name": "AFNY",
+      "note": "Very little text found. This page may load its listings with JavaScript, which site-watch can't see.",
+      "status": "watching",
+      "url": "https://afny.org/re-rentals"
+    },
+    "ahg-leasing": {
+      "error": "HTTPSConnectionPool(host='ahgleasing.com', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='ahgleasing.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+      "mode": "listings",
+      "name": "AHG Leasing",
+      "status": "error",
+      "url": "https://ahgleasing.com/"
+    },
+    "bronx-pro-group": {
+      "change_count": 0,
+      "fingerprint": "257ec38f8021",
+      "first_seen": "2026-12-08T08:46:30+00:00",
+      "mode": "listings",
+      "name": "Bronx Pro Group",
+      "status": "watching",
+      "url": "https://bronxprogroup.com/apartments"
+    },
+    "cgmr-compliance": {
+      "error": "404 Client Error: Not Found for url: https://cgmrcompliance.com/housing-opportunities",
+      "mode": "listings",
+      "name": "CGMR Compliance",
+      "status": "error",
+      "url": "https://cgmrcompliance.com/housing-opportunities"
+    },
+    "clinton-management": {
+      "change_count": 0,
+      "fingerprint": "b605faa8ac8a",
+      "first_seen": "2026-12-08T08:46:30+00:00",
+      "mode": "listings",
+      "name": "Clinton Management",
+      "status": "watching",
+      "url": "https://www.clintonmanagement.com/availabilities/affordable/"
+    },
+    "east-village-homes-rentcafe": {
+      "change_count": 0,
+      "fingerprint": "65fd9d59bc5a",
+      "first_seen": "2026-12-08T08:46:30+00:00",
+      "mode": "listings",
+      "name": "East Village Homes (RentCafe)",
+      "status": "watching",
+      "url": "https://east-village-homes-owner-llc.rentcafewebsite.com/floorplans.aspx"
+    },
+    "fifth-avenue-committee": {
+      "change_count": 0,
+      "fingerprint": "1bf1e49d4f59",
+      "first_seen": "2026-12-08T08:46:30+00:00",
+      "mode": "listings",
+      "name": "Fifth Avenue Committee",
+      "status": "watching",
+      "url": "https://fifthave.org/re-rental-availabilities/"
+    },
+    "housing-partnership": {
+      "change_count": 0,
+      "fingerprint": "31f0c7ac957e",
+      "first_seen": "2026-12-08T08:46:30+00:00",
+      "mode": "listings",
+      "name": "Housing Partnership",
+      "status": "watching",
+      "url": "https://www.housingpartnership.com/services/current-vacancies"
+    },
+    "iafford-ny": {
+      "change_count": 0,
+      "fingerprint": "01ba4719c80b",
+      "first_seen": "2026-12-08T08:46:30+00:00",
+      "mode": "listings",
+      "name": "iAfford NY",
+      "note": "Very little text found. This page may load its listings with JavaScript, which site-watch can't see.",
+      "status": "watching",
+      "url": "https://iaffordny.com/re-rentals"
+    },
+    "ibis-portal": {
+      "error": "HTTPSConnectionPool(host='ibis.powerappsportals.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='ibis.powerappsportals.com', port=443): Failed to resolve 'ibis.powerappsportals.com' ([Errno -2] Name or service not known)\"))",
+      "mode": "listings",
+      "name": "IBIS portal",
+      "status": "error",
+      "url": "https://ibis.powerappsportals.com/"
+    },
+    "ihr-rentals": {
+      "change_count": 0,
+      "fingerprint": "5c6359b97604",
+      "first_seen": "2026-12-08T08:46:30+00:00",
+      "mode": "listings",
+      "name": "IHR Rentals",
+      "status": "watching",
+      "url": "https://ihrerentals.com/"
+    },
+    "k-g-upright": {
+      "change_count": 0,
+      "fingerprint": "19326ea2d480",
+      "first_seen": "2026-12-08T08:46:30+00:00",
+      "mode": "listings",
+      "name": "K&G Upright",
+      "status": "watching",
+      "url": "https://kgupright.com/current-vacancies"
+    },
+    "langsam-property-services": {
+      "change_count": 0,
+      "fingerprint": "5f0d49235ffc",
+      "first_seen": "2026-12-08T08:46:30+00:00",
+      "mode": "listings",
+      "name": "Langsam Property Services",
+      "status": "watching",
+      "url": "https://www.langsampropertyservices.com/affordable-rental-opportunities"
+    },
+    "larris-marketing": {
+      "change_count": 0,
+      "fingerprint": "08b3e66e91bb",
+      "first_seen": "2026-12-08T08:46:30+00:00",
+      "mode": "listings",
+      "name": "Larris Marketing",
+      "status": "watching",
+      "url": "https://larrismarketing.com/re-rentals"
+    },
+    "mgny-consulting": {
+      "change_count": 0,
+      "fingerprint": "f4b4324382ab",
+      "first_seen": "2026-12-08T08:46:30+00:00",
+      "mode": "listings",
+      "name": "MGNY Consulting",
+      "status": "watching",
+      "url": "https://mgnyconsulting.com/listings/"
+    },
+    "micki-garcia-realty": {
+      "change_count": 0,
+      "fingerprint": "945afd049586",
+      "first_seen": "2026-12-08T08:46:30+00:00",
+      "mode": "listings",
+      "name": "Micki Garcia Realty",
+      "status": "watching",
+      "url": "https://www.mickigarciarealty.com/"
+    },
+    "mns": {
+      "change_count": 0,
+      "fingerprint": "3305fdb36ce8",
+      "first_seen": "2026-12-08T08:46:30+00:00",
+      "mode": "listings",
+      "name": "MNS",
+      "status": "watching",
+      "url": "https://www.mns.com/affordable_units"
+    },
+    "mutual-housing-ny": {
+      "change_count": 0,
+      "fingerprint": "aec4841a4086",
+      "first_seen": "2026-12-08T08:46:30+00:00",
+      "mode": "listings",
+      "name": "Mutual Housing NY",
+      "status": "watching",
+      "url": "https://www.mutualhousingny.org/affordable-re-rental-units"
+    },
+    "reside-new-york": {
+      "error": "403 Client Error: Forbidden for url: https://residenewyork.com/property-status/open-market/",
+      "mode": "listings",
+      "name": "Reside New York",
+      "status": "error",
+      "url": "https://residenewyork.com/property-status/open-market/"
+    },
+    "riseboro-woodlawn-senior-living": {
+      "change_count": 0,
+      "fingerprint": "98b26b863e43",
+      "first_seen": "2026-12-08T08:46:30+00:00",
+      "mode": "listings",
+      "name": "RiseBoro Woodlawn Senior Living",
+      "status": "watching",
+      "url": "https://riseboro.org/housing/woodlawn-senior-living/"
+    },
+    "settlement-housing-fund": {
+      "change_count": 0,
+      "fingerprint": "574e0ed117f4",
+      "first_seen": "2026-12-08T08:46:30+00:00",
+      "mode": "listings",
+      "name": "Settlement Housing Fund",
+      "status": "watching",
+      "url": "https://www.settlementhousingfund.org/find-housing/"
+    },
+    "sjp-ny": {
+      "change_count": 0,
+      "fingerprint": "7eaf59257b83",
+      "first_seen": "2026-12-08T08:46:30+00:00",
+      "mode": "listings",
+      "name": "SJP NY",
+      "status": "watching",
+      "url": "https://www.sjpny.com/affordable-rerentals"
+    },
+    "sois-real-estate-consulting": {
+      "change_count": 0,
+      "fingerprint": "a6c62d6ce779",
+      "first_seen": "2026-12-08T08:46:30+00:00",
+      "mode": "listings",
+      "name": "SOIS Real Estate Consulting",
+      "status": "watching",
+      "url": "https://soisrealestateconsulting.com/current-projects-1"
+    },
+    "spring-management": {
+      "change_count": 0,
+      "fingerprint": "0ff91fa98e5d",
+      "first_seen": "2026-12-08T08:46:30+00:00",
+      "mode": "listings",
+      "name": "Spring Management",
+      "status": "watching",
+      "url": "https://springmanagement.net/apartments-for-rent/"
+    },
+    "st-nicks-alliance": {
+      "change_count": 0,
+      "fingerprint": "b2eec4cfaa09",
+      "first_seen": "2026-12-08T08:46:30+00:00",
+      "mode": "listings",
+      "name": "St. Nicks Alliance",
+      "status": "watching",
+      "url": "https://stnicksalliance.org/get-help-affordable-housing/"
+    },
+    "sterling-23": {
+      "change_count": 0,
+      "fingerprint": "9e6cdb9db3c3",
+      "first_seen": "2026-12-08T08:46:30+00:00",
+      "mode": "listings",
+      "name": "Sterling 23",
+      "status": "watching",
+      "url": "https://www.sterling23.com/?page=affordable"
+    },
+    "taxace-ny": {
+      "change_count": 0,
+      "fingerprint": "e9268bf166ea",
+      "first_seen": "2026-12-08T08:46:30+00:00",
+      "mode": "listings",
+      "name": "Taxace NY",
+      "status": "watching",
+      "url": "https://www.taxaceny.com/projects-8"
+    },
+    "tfc": {
+      "change_count": 0,
+      "fingerprint": "01ba4719c80b",
+      "first_seen": "2026-12-08T08:46:30+00:00",
+      "mode": "listings",
+      "name": "TFC",
+      "note": "Very little text found. This page may load its listings with JavaScript, which site-watch can't see.",
+      "status": "watching",
+      "url": "https://tfc.com/about/affordable-re-rentals"
+    },
+    "the-bridge": {
+      "change_count": 0,
+      "fingerprint": "0a53e793dda1",
+      "first_seen": "2026-12-08T08:46:30+00:00",
+      "mode": "listings",
+      "name": "The Bridge",
+      "status": "watching",
+      "url": "https://www.thebridgeny.org/news-and-media"
+    },
+    "wavecrest-rentals": {
+      "error": "HTTPSConnectionPool(host='wavecrestrentals.com', port=443): Max retries exceeded with url: /section.php?id=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='wavecrestrentals.com', port=443) at 0x7cc3c238c410>, 'Connection to wavecrestrentals.com timed out. (connect timeout=30)'))",
+      "mode": "listings",
+      "name": "Wavecrest Rentals",
+      "status": "error",
+      "url": "https://wavecrestrentals.com/section.php?id=1"
+    },
+    "your-neighborhood-housing": {
+      "change_count": 0,
+      "fingerprint": "53c2515c0980",
+      "first_seen": "2026-12-08T08:46:30+00:00",
+      "mode": "listings",
+      "name": "Your Neighborhood Housing",
+      "status": "watching",
+      "url": "https://yourneighborhoodhousing.com/"
+    }
+  }
+}
