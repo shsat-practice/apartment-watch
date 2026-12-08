@@ -1,0 +1,57 @@
+name: Check websites
+
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+  push:
+    paths: ["sites.yml"]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: site-watch
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Check sites
+        id: monitor
+        run: python monitor.py
+
+      - name: Save snapshots
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add snapshots docs/status.json
+          if git diff --cached --quiet; then
+            echo "Nothing new to save."
+          else
+            git commit -m "Update snapshots: ${{ steps.monitor.outputs.count }} with new listings"
+            git pull --rebase
+            git push
+          fi
+
+      - name: Open an issue (GitHub emails you)
+        if: steps.monitor.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh label create new-listing --color 2EA44F --description "Found by site-watch" --force || true
+          gh issue create \
+            --title "🏠 New: ${{ steps.monitor.outputs.names }}" \
+            --body-file changes.md \
+            --label new-listing
