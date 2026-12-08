@@ -29,10 +29,12 @@
       "url": "https://afny.org/re-rentals"
     },
     "ahg-leasing": {
-      "error": "HTTPSConnectionPool(host='ahgleasing.com', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='ahgleasing.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+      "change_count": 0,
+      "fingerprint": "537834834978",
+      "first_seen": "2026-12-08T21:20:18+00:00",
       "mode": "listings",
       "name": "AHG Leasing",
-      "status": "error",
+      "status": "watching",
       "url": "https://ahgleasing.com/"
     },
     "bronx-pro-group": {
@@ -98,10 +100,12 @@
       "url": "https://iaffordny.com/re-rentals"
     },
     "ibis-portal": {
-      "error": "HTTPSConnectionPool(host='ibis.powerappsportals.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='ibis.powerappsportals.com', port=443): Failed to resolve 'ibis.powerappsportals.com' ([Errno -2] Name or service not known)\"))",
+      "change_count": 0,
+      "fingerprint": "1f593c98eab8",
+      "first_seen": "2026-12-08T21:20:18+00:00",
       "mode": "listings",
       "name": "IBIS portal",
-      "status": "error",
+      "status": "watching",
       "url": "https://ibis.powerappsportals.com/"
     },
     "ihr-rentals": {
@@ -141,12 +145,19 @@
       "url": "https://larrismarketing.com/re-rentals"
     },
     "mgny-consulting": {
-      "change_count": 0,
-      "fingerprint": "f4b4324382ab",
+      "change_count": 1,
+      "fingerprint": "22c6f267cb1e",
       "first_seen": "2026-12-08T08:46:30+00:00",
+      "last_changed": "2026-12-08T21:20:18+00:00",
+      "latest": [
+        "23 results",
+        "2423 Barker Avenue Apartments",
+        "2423 Barker Avenue Bronx, NY 10467",
+        "$127,132 - $198,510"
+      ],
       "mode": "listings",
       "name": "MGNY Consulting",
-      "status": "watching",
+      "status": "new",
       "url": "https://mgnyconsulting.com/listings/"
     },
     "micki-garcia-realty": {
@@ -159,12 +170,20 @@
       "url": "https://www.mickigarciarealty.com/"
     },
     "mns": {
-      "change_count": 0,
-      "fingerprint": "3305fdb36ce8",
+      "change_count": 1,
+      "fingerprint": "68de9b613082",
       "first_seen": "2026-12-08T08:46:30+00:00",
+      "last_changed": "2026-12-08T21:20:18+00:00",
+      "latest": [
+        "Downtown Brooklyn",
+        "260 Gold ST",
+        "517",
+        "410",
+        "Balcony"
+      ],
       "mode": "listings",
       "name": "MNS",
-      "status": "watching",
+      "status": "new",
       "url": "https://www.mns.com/affordable_units"
     },
     "mutual-housing-ny": {
@@ -275,10 +294,12 @@
       "url": "https://www.thebridgeny.org/news-and-media"
     },
     "wavecrest-rentals": {
-      "error": "HTTPSConnectionPool(host='wavecrestrentals.com', port=443): Max retries exceeded with url: /section.php?id=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='wavecrestrentals.com', port=443) at 0x7cc3c238c410>, 'Connection to wavecrestrentals.com timed out. (connect timeout=30)'))",
+      "change_count": 0,
+      "fingerprint": "48b4aa3f88a6",
+      "first_seen": "2026-12-08T21:20:18+00:00",
       "mode": "listings",
       "name": "Wavecrest Rentals",
-      "status": "error",
+      "status": "watching",
       "url": "https://wavecrestrentals.com/section.php?id=1"
     },
     "your-neighborhood-housing": {

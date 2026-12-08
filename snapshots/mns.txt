@@ -19,10 +19,12 @@ UNITS
 New York City is committed to the principle of inclusivity in all of its neighborhoods, including supporting New Yorkers to reside in neighborhoods of their choice, regardless of their neighborhood of origin and regardless of the neighborhood into which they want to move.
 Availability
 Neighborhood
+Downtown Brooklyn
 Long Island City
 Morris Heights
 Greenpoint
 Buildings
+260 Gold ST
 36-20 Steinway ST
 1730 Harrison AVE
 65 Dupont ST
@@ -50,6 +52,14 @@ Video
 1
 1
 $2,653
+260 Gold ST
+517
+410
+•
+Balcony
+1
+1
+$2,658
 65 Dupont ST
 202
 •
@@ -143,6 +153,12 @@ Thank you for your feedback
 🔗 • → https://www.mns.com/details/240428/rental/morris+heights/bronx
 🔗 1 → https://www.mns.com/details/240428/rental/morris+heights/bronx
 🔗 $2,653 → https://www.mns.com/details/240428/rental/morris+heights/bronx
+🔗 260 Gold ST → https://www.mns.com/details/241095/rental/downtown+brooklyn/brooklyn
+🔗 517 → https://www.mns.com/details/241095/rental/downtown+brooklyn/brooklyn
+🔗 410 → https://www.mns.com/details/241095/rental/downtown+brooklyn/brooklyn
+🔗 • Balcony → https://www.mns.com/details/241095/rental/downtown+brooklyn/brooklyn
+🔗 1 → https://www.mns.com/details/241095/rental/downtown+brooklyn/brooklyn
+🔗 $2,658 → https://www.mns.com/details/241095/rental/downtown+brooklyn/brooklyn
 🔗 65 Dupont ST → https://www.mns.com/details/240777/rental/greenpoint/brooklyn
 🔗 202 → https://www.mns.com/details/240777/rental/greenpoint/brooklyn
 🔗 (link) → https://www.mns.com/details/240777/rental/greenpoint/brooklyn

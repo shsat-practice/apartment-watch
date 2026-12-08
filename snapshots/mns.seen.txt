@@ -1,4 +1,5 @@
 $2,653
+$2,658
 $3,160
 $3,423
 $5,096
@@ -8,13 +9,16 @@ $5,096
 2
 202
 205
+260 Gold ST
 3
 313
 36-20 Steinway ST
 3D
 3D TOUR
 40 N 6TH ST, BROOKLYN, NY 11249
+410
 4N
+517
 524
 65 Dupont ST
 718-222-0211
@@ -23,6 +27,7 @@ Affordable Housing
 Agents
 Availability
 Available Listings
+Balcony
 Bedrooms
 Building Sign
 Buildings
@@ -31,6 +36,7 @@ Clients
 Contact
 Data
 Download PDF file
+Downtown Brooklyn
 FARE Act
 Facebook
 Facebook icon
@@ -100,6 +106,7 @@ this floorplan
 © 2026. All rights reserved.
 •
 🔗 $2,653 → https://www.mns.com/details/240428/rental/morris+heights/bronx
+🔗 $2,658 → https://www.mns.com/details/241095/rental/downtown+brooklyn/brooklyn
 🔗 $3,160 → https://www.mns.com/details/240777/rental/greenpoint/brooklyn
 🔗 $3,423 → https://www.mns.com/details/241054/rental/greenpoint/brooklyn
 🔗 $3,423 → https://www.mns.com/details/241055/rental/greenpoint/brooklyn
@@ -119,13 +126,17 @@ this floorplan
 🔗 1 → https://www.mns.com/details/241054/rental/greenpoint/brooklyn
 🔗 1 → https://www.mns.com/details/241055/rental/greenpoint/brooklyn
 🔗 1 → https://www.mns.com/details/241085/rental/long+island+city/queens
+🔗 1 → https://www.mns.com/details/241095/rental/downtown+brooklyn/brooklyn
 🔗 1730 Harrison AVE → https://www.mns.com/details/240428/rental/morris+heights/bronx
 🔗 2 → https://www.mns.com/details/241085/rental/long+island+city/queens
 🔗 202 → https://www.mns.com/details/240777/rental/greenpoint/brooklyn
 🔗 205 → https://www.mns.com/details/241085/rental/long+island+city/queens
+🔗 260 Gold ST → https://www.mns.com/details/241095/rental/downtown+brooklyn/brooklyn
 🔗 313 → https://www.mns.com/details/241055/rental/greenpoint/brooklyn
 🔗 36-20 Steinway ST → https://www.mns.com/details/241085/rental/long+island+city/queens
+🔗 410 → https://www.mns.com/details/241095/rental/downtown+brooklyn/brooklyn
 🔗 4N → https://www.mns.com/details/240428/rental/morris+heights/bronx
+🔗 517 → https://www.mns.com/details/241095/rental/downtown+brooklyn/brooklyn
 🔗 524 → https://www.mns.com/details/241054/rental/greenpoint/brooklyn
 🔗 65 Dupont ST → https://www.mns.com/details/240777/rental/greenpoint/brooklyn
 🔗 65 Dupont ST → https://www.mns.com/details/241054/rental/greenpoint/brooklyn
@@ -154,6 +165,7 @@ this floorplan
 🔗 View Video Tour → https://www.mns.com/affordable_units
 🔗 X icon → https://x.com/MNSrealestate
 🔗 home → https://www.mns.com
+🔗 • Balcony → https://www.mns.com/details/241095/rental/downtown+brooklyn/brooklyn
 🔗 • Terrace → https://www.mns.com/details/241085/rental/long+island+city/queens
 🔗 • → https://www.mns.com/details/240428/rental/morris+heights/bronx
 🔗 • → https://www.mns.com/details/240777/rental/greenpoint/brooklyn
