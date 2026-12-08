@@ -1,0 +1,143 @@
+# ─────────────────────────────────────────────────────────────
+#  The pages to watch. Edit this file to add or remove sites.
+#  (You can edit it right on github.com — click the pencil icon.)
+# ─────────────────────────────────────────────────────────────
+#
+# Each site needs a name (all different) and a url. Optional extras:
+#
+#   selector:  only watch part of the page, using a CSS selector,
+#              e.g. "main", "#listings", ".vacancies"
+#              (tip: right-click the part you want → Inspect to find it)
+#
+#   mode:      listings (default) — alert only on NEW text or NEW links,
+#                                   e.g. a new address, unit, or flyer PDF
+#              text                — alert on any change to the words
+#              html                — alert on any change to the HTML code
+#
+#   ignore:    patterns (regular expressions) to erase before comparing,
+#              e.g. '© \d{4}' or 'Updated .* ago'
+#
+# To pause a site, put a # in front of each of its lines.
+
+sites:
+  - name: ACJ International Realty
+    url: https://www.acjinternationalrealty.com/affordable-re-rentals
+
+  - name: AFNY
+    url: https://afny.org/re-rentals
+
+  - name: Bronx Pro Group
+    url: https://bronxprogroup.com/apartments
+
+  - name: CGMR Compliance
+    url: https://cgmrcompliance.com/housing-opportunities
+
+  - name: Clinton Management
+    url: https://www.clintonmanagement.com/availabilities/affordable/
+
+  - name: Fifth Avenue Committee
+    url: https://fifthave.org/re-rental-availabilities/
+
+  - name: Housing Partnership
+    url: https://www.housingpartnership.com/services/current-vacancies
+
+  - name: iAfford NY
+    url: https://iaffordny.com/re-rentals
+
+  - name: IHR Rentals
+    url: https://ihrerentals.com/
+
+  - name: IBIS portal
+    url: https://ibis.powerappsportals.com/
+
+  - name: K&G Upright
+    url: https://kgupright.com/current-vacancies   # listings are here, not the homepage
+
+  - name: Langsam Property Services
+    url: https://www.langsampropertyservices.com/affordable-rental-opportunities
+
+  - name: Larris Marketing
+    url: https://larrismarketing.com/re-rentals
+
+  - name: MGNY Consulting
+    url: https://mgnyconsulting.com/listings/
+
+  - name: Mutual Housing NY
+    url: https://www.mutualhousingny.org/affordable-re-rental-units
+
+  - name: Micki Garcia Realty
+    url: https://www.mickigarciarealty.com/
+
+  - name: MNS
+    url: https://www.mns.com/affordable_units
+
+  - name: AHG Leasing
+    url: https://ahgleasing.com/
+
+  - name: Reside New York
+    url: https://residenewyork.com/property-status/open-market/
+
+  - name: RiseBoro Woodlawn Senior Living
+    url: https://riseboro.org/housing/woodlawn-senior-living/
+
+  - name: Settlement Housing Fund
+    url: https://www.settlementhousingfund.org/find-housing/
+
+  - name: SJP NY
+    url: https://www.sjpny.com/affordable-rerentals
+
+  - name: SOIS Real Estate Consulting
+    url: https://soisrealestateconsulting.com/current-projects-1
+
+  - name: Spring Management
+    url: https://springmanagement.net/apartments-for-rent/
+
+  - name: St. Nicks Alliance
+    url: https://stnicksalliance.org/get-help-affordable-housing/
+
+  - name: East Village Homes (RentCafe)
+    url: https://east-village-homes-owner-llc.rentcafewebsite.com/floorplans.aspx   # the homepage loads units with JavaScript
+
+  - name: Sterling 23
+    url: https://www.sterling23.com/?page=affordable
+
+  - name: Affordable Living NYC (HPD)
+    url: https://sites.google.com/affordablelivingnyc.com/hpd/home
+
+  - name: Taxace NY
+    url: https://www.taxaceny.com/projects-8
+
+  - name: TFC
+    url: https://tfc.com/about/affordable-re-rentals
+
+  - name: The Bridge
+    url: https://www.thebridgeny.org/news-and-media
+
+  - name: Wavecrest Rentals
+    url: https://wavecrestrentals.com/section.php?id=1
+
+  - name: Your Neighborhood Housing
+    url: https://yourneighborhoodhousing.com/
+
+# ── Not watched (these won't work well with this tool) ──────────
+#
+#  Pronto Housing — the page is built entirely with JavaScript, so the
+#  tool would only see a blank page. Check it by hand.
+#  - name: Pronto Housing
+#    url: https://prontohousingrentals.com/listings
+#
+#  Riverton Square (StreetEasy) — StreetEasy usually blocks GitHub's
+#  servers, and the page's "nearby listings" change constantly.
+#  Use StreetEasy's own alerts: open the building page, click Save.
+#  - name: Riverton Square
+#    url: https://streeteasy.com/building/riverton-square
+#
+#  Reclaim HDFC (Rent Manager) — this site asks automated tools not
+#  to read it. Remove the #s below if you decide to watch it anyway.
+#  - name: Reclaim HDFC
+#    url: https://sbmgmt.sitemanager.rentmanager.com/RECLAIMHDFC.aspx
+
+settings:
+  default_mode: listings
+  timeout_seconds: 30
+  max_alert_lines: 40   # most new lines shown per site in one alert

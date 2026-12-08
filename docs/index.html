@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Apartment watch</title>
+<style>
+  :root {
+    --bg: #f6f5f1; --card: #fff; --ink: #1c1b19; --muted: #6b6860; --line: #e4e1d8;
+    --ok: #2f7a4f; --changed: #b5650d; --err: #b3261e;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #151513; --card: #1f1e1b; --ink: #eeece6; --muted: #9b978d; --line: #33312c;
+            --ok: #6cc391; --changed: #f0a548; --err: #ff8a80; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+         font: 15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 20px; }
+  h1 { font-size: 28px; margin: 0 0 4px; letter-spacing: -0.02em; }
+  .sub { color: var(--muted); margin: 0 0 32px; }
+  .site { background: var(--card); border: 1px solid var(--line); border-radius: 12px;
+          padding: 16px 18px; margin-bottom: 12px; display: grid;
+          grid-template-columns: 1fr auto; gap: 4px 16px; align-items: center; }
+  .name { font-weight: 600; }
+  .url { color: var(--muted); font-size: 13px; word-break: break-all; text-decoration: none; }
+  .url:hover { text-decoration: underline; }
+  .pill { grid-row: span 2; font-size: 12px; font-weight: 600; padding: 4px 10px;
+          border-radius: 999px; border: 1px solid currentColor; white-space: nowrap; }
+  .watching { color: var(--ok); } .new, .changed { color: var(--changed); } .error { color: var(--err); }
+  .meta { grid-column: 1 / -1; color: var(--muted); font-size: 13px; }
+  .meta .error, .meta .note, .meta .latest { display: block; margin-top: 4px; }
+  .meta .latest { color: var(--ink); }
+  .meta .note { color: var(--changed); }
+  .empty { color: var(--muted); }
+  footer { margin-top: 32px; color: var(--muted); font-size: 13px; }
+  footer a { color: inherit; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Apartment watch</h1>
+  <p class="sub" id="summary">Loading…</p>
+  <div id="list"></div>
+  <footer id="footer"></footer>
+</main>
+<script>
+  const ago = iso => {
+    if (!iso) return "never";
+    const s = (Date.now() - new Date(iso)) / 1000;
+    const units = [["year", 31536000], ["month", 2592000], ["day", 86400], ["hour", 3600], ["minute", 60]];
+    for (const [u, n] of units) if (s >= n) { const v = Math.floor(s / n); return `${v} ${u}${v > 1 ? "s" : ""} ago`; }
+    return "just now";
+  };
+  const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const label = { watching: "Watching", new: "New!", changed: "New!", error: "Error" };
+
+  // Links back to the repo when hosted on GitHub Pages (user.github.io/repo/)
+  const [user] = location.hostname.split(".");
+  const repo = location.pathname.split("/").filter(Boolean)[0];
+  const repoUrl = location.hostname.endsWith("github.io") && repo ? `https://github.com/${user}/${repo}` : null;
+
+  fetch("status.json", { cache: "no-store" })
+    .then(r => r.json())
+    .then(data => {
+      const sites = Object.values(data.sites || {}).sort((a, b) =>
+        (b.last_changed || "").localeCompare(a.last_changed || ""));
+      const changed = sites.filter(s => s.status === "new" || s.status === "changed").length;
+      document.getElementById("summary").textContent = sites.length
+        ? `Watching ${sites.length} site${sites.length > 1 ? "s" : ""}` + (changed ? ` · ${changed} with something new at the last check` : "")
+        : "";
+      document.getElementById("list").innerHTML = sites.length ? sites.map(s => `
+        <div class="site">
+          <div class="name">${esc(s.name)}</div>
+          <span class="pill ${esc(s.status)}">${label[s.status] || esc(s.status)}</span>
+          <a class="url" href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.url)}</a>
+          <div class="meta">
+            Last new item ${ago(s.last_changed)} · ${s.change_count || 0} alert${s.change_count === 1 ? "" : "s"} so far
+            · watching since ${s.first_seen ? new Date(s.first_seen).toLocaleDateString() : "—"}
+            ${s.latest && s.latest.length ? `<span class="latest">Latest: ${s.latest.map(esc).join(" · ")}</span>` : ""}
+            ${s.note ? `<span class="note">⚠️ ${esc(s.note)}</span>` : ""}
+            ${s.error ? `<span class="error">${esc(s.error)}</span>` : ""}
+          </div>
+        </div>`).join("")
+        : `<p class="empty">No sites yet — add some to sites.yml.</p>`;
+      document.getElementById("footer").innerHTML = repoUrl
+        ? `<a href="${repoUrl}/issues?q=label%3Anew-listing">All alerts</a> · <a href="${repoUrl}/actions">Check history</a> · <a href="${repoUrl}/edit/main/sites.yml">Edit sites</a>`
+        : "";
+    })
+    .catch(() => { document.getElementById("summary").textContent = "No status yet — the first check hasn't run."; });
+</script>
+</body>
+</html>
