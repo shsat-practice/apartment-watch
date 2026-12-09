@@ -10,12 +10,17 @@
       "url": "https://www.acjinternationalrealty.com/affordable-re-rentals"
     },
     "affordable-living-nyc-hpd": {
-      "change_count": 0,
-      "fingerprint": "e4af4d19e90a",
+      "change_count": 1,
+      "fingerprint": "1055afa69c1d",
       "first_seen": "2026-12-08T08:46:30+00:00",
+      "last_changed": "2026-12-09T22:24:38+00:00",
+      "latest": [
+        "$3,661.00",
+        "$131,142.86"
+      ],
       "mode": "listings",
       "name": "Affordable Living NYC (HPD)",
-      "status": "watching",
+      "status": "new",
       "url": "https://sites.google.com/affordablelivingnyc.com/hpd/home"
     },
     "afny": {
@@ -29,12 +34,16 @@
       "url": "https://afny.org/re-rentals"
     },
     "ahg-leasing": {
-      "change_count": 0,
-      "fingerprint": "537834834978",
+      "change_count": 1,
+      "fingerprint": "480e4e2055ff",
       "first_seen": "2026-12-08T21:20:18+00:00",
+      "last_changed": "2026-12-09T22:24:38+00:00",
+      "latest": [
+        "December 9, 2026"
+      ],
       "mode": "listings",
       "name": "AHG Leasing",
-      "status": "watching",
+      "status": "new",
       "url": "https://ahgleasing.com/"
     },
     "bronx-pro-group": {
@@ -73,7 +82,7 @@
     },
     "fifth-avenue-committee": {
       "change_count": 0,
-      "fingerprint": "1bf1e49d4f59",
+      "fingerprint": "1bf28371c818",
       "first_seen": "2026-12-08T08:46:30+00:00",
       "mode": "listings",
       "name": "Fifth Avenue Committee",
@@ -145,19 +154,18 @@
       "url": "https://larrismarketing.com/re-rentals"
     },
     "mgny-consulting": {
-      "change_count": 1,
-      "fingerprint": "22c6f267cb1e",
+      "change_count": 2,
+      "fingerprint": "0920f47449c2",
       "first_seen": "2026-12-08T08:46:30+00:00",
-      "last_changed": "2026-12-08T21:20:18+00:00",
+      "last_changed": "2026-12-09T22:24:38+00:00",
       "latest": [
-        "23 results",
-        "2423 Barker Avenue Apartments",
-        "2423 Barker Avenue Bronx, NY 10467",
-        "$127,132 - $198,510"
+        "485 East 28th Street",
+        "485 East 28th Street, Brooklyn, NY 11210",
+        "$78,537 - $198,510"
       ],
       "mode": "listings",
       "name": "MGNY Consulting",
-      "status": "watching",
+      "status": "new",
       "url": "https://mgnyconsulting.com/listings/"
     },
     "micki-garcia-realty": {
