@@ -72,12 +72,6 @@ $3,160
 0
 1
 $3,423
-65 Dupont ST
-313
-•
-0
-1
-$3,423
 36-20 Steinway ST
 205
 •
@@ -173,13 +167,6 @@ Thank you for your feedback
 🔗 0 → https://www.mns.com/details/241054/rental/greenpoint/brooklyn
 🔗 1 → https://www.mns.com/details/241054/rental/greenpoint/brooklyn
 🔗 $3,423 → https://www.mns.com/details/241054/rental/greenpoint/brooklyn
-🔗 65 Dupont ST → https://www.mns.com/details/241055/rental/greenpoint/brooklyn
-🔗 313 → https://www.mns.com/details/241055/rental/greenpoint/brooklyn
-🔗 (link) → https://www.mns.com/details/241055/rental/greenpoint/brooklyn
-🔗 • → https://www.mns.com/details/241055/rental/greenpoint/brooklyn
-🔗 0 → https://www.mns.com/details/241055/rental/greenpoint/brooklyn
-🔗 1 → https://www.mns.com/details/241055/rental/greenpoint/brooklyn
-🔗 $3,423 → https://www.mns.com/details/241055/rental/greenpoint/brooklyn
 🔗 36-20 Steinway ST → https://www.mns.com/details/241085/rental/long+island+city/queens
 🔗 205 → https://www.mns.com/details/241085/rental/long+island+city/queens
 🔗 (link) → https://www.mns.com/details/241085/rental/long+island+city/queens

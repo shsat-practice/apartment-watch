@@ -20,7 +20,7 @@
       ],
       "mode": "listings",
       "name": "Affordable Living NYC (HPD)",
-      "status": "new",
+      "status": "watching",
       "url": "https://sites.google.com/affordablelivingnyc.com/hpd/home"
     },
     "afny": {
@@ -43,7 +43,7 @@
       ],
       "mode": "listings",
       "name": "AHG Leasing",
-      "status": "new",
+      "status": "watching",
       "url": "https://ahgleasing.com/"
     },
     "bronx-pro-group": {
@@ -165,7 +165,7 @@
       ],
       "mode": "listings",
       "name": "MGNY Consulting",
-      "status": "new",
+      "status": "watching",
       "url": "https://mgnyconsulting.com/listings/"
     },
     "micki-garcia-realty": {
@@ -179,7 +179,7 @@
     },
     "mns": {
       "change_count": 1,
-      "fingerprint": "68de9b613082",
+      "fingerprint": "b633f25b170e",
       "first_seen": "2026-12-08T08:46:30+00:00",
       "last_changed": "2026-12-08T21:20:18+00:00",
       "latest": [
