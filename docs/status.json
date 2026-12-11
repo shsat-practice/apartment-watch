@@ -10,16 +10,16 @@
       "url": "https://www.acjinternationalrealty.com/affordable-re-rentals"
     },
     "affordable-living-nyc-hpd": {
-      "change_count": 2,
-      "fingerprint": "f5fcb9a6e0d0",
+      "change_count": 3,
+      "fingerprint": "e1b258f8a03d",
       "first_seen": "2026-12-08T08:46:30+00:00",
-      "last_changed": "2026-12-11T04:26:34+00:00",
+      "last_changed": "2026-12-11T21:54:50+00:00",
       "latest": [
-        "$3,072.62",
-        "$114,192.69",
-        "668 Bushwick Ave.",
-        "$2,315.93",
-        "$85,986.17"
+        "38-27 32nd St.",
+        "$1,931.25",
+        "$71,837.14",
+        "$95,040.00",
+        "$108,560.00"
       ],
       "mode": "listings",
       "name": "Affordable Living NYC (HPD)",
@@ -37,16 +37,16 @@
       "url": "https://afny.org/re-rentals"
     },
     "ahg-leasing": {
-      "change_count": 1,
-      "fingerprint": "480e4e2055ff",
+      "change_count": 2,
+      "fingerprint": "df7ea5b25074",
       "first_seen": "2026-12-08T21:20:18+00:00",
-      "last_changed": "2026-12-09T22:24:38+00:00",
+      "last_changed": "2026-12-11T21:54:50+00:00",
       "latest": [
-        "December 9, 2026"
+        "December 11, 2026"
       ],
       "mode": "listings",
       "name": "AHG Leasing",
-      "status": "watching",
+      "status": "new",
       "url": "https://ahgleasing.com/"
     },
     "bronx-pro-group": {
@@ -190,7 +190,7 @@
       ],
       "mode": "listings",
       "name": "MNS",
-      "status": "new",
+      "status": "watching",
       "url": "https://www.mns.com/affordable_units"
     },
     "mutual-housing-ny": {
@@ -282,7 +282,7 @@
       ],
       "mode": "listings",
       "name": "Taxace NY",
-      "status": "new",
+      "status": "watching",
       "url": "https://www.taxaceny.com/projects-8"
     },
     "tfc": {
