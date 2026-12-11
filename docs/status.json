@@ -10,17 +10,20 @@
       "url": "https://www.acjinternationalrealty.com/affordable-re-rentals"
     },
     "affordable-living-nyc-hpd": {
-      "change_count": 1,
-      "fingerprint": "1055afa69c1d",
+      "change_count": 2,
+      "fingerprint": "f5fcb9a6e0d0",
       "first_seen": "2026-12-08T08:46:30+00:00",
-      "last_changed": "2026-12-09T22:24:38+00:00",
+      "last_changed": "2026-12-11T04:26:34+00:00",
       "latest": [
-        "$3,661.00",
-        "$131,142.86"
+        "$3,072.62",
+        "$114,192.69",
+        "668 Bushwick Ave.",
+        "$2,315.93",
+        "$85,986.17"
       ],
       "mode": "listings",
       "name": "Affordable Living NYC (HPD)",
-      "status": "watching",
+      "status": "new",
       "url": "https://sites.google.com/affordablelivingnyc.com/hpd/home"
     },
     "afny": {
@@ -178,20 +181,16 @@
       "url": "https://www.mickigarciarealty.com/"
     },
     "mns": {
-      "change_count": 1,
-      "fingerprint": "b633f25b170e",
+      "change_count": 2,
+      "fingerprint": "8e3699e13cad",
       "first_seen": "2026-12-08T08:46:30+00:00",
-      "last_changed": "2026-12-08T21:20:18+00:00",
+      "last_changed": "2026-12-11T04:26:34+00:00",
       "latest": [
-        "Downtown Brooklyn",
-        "260 Gold ST",
-        "517",
-        "410",
-        "Balcony"
+        "75 Dupont ST"
       ],
       "mode": "listings",
       "name": "MNS",
-      "status": "watching",
+      "status": "new",
       "url": "https://www.mns.com/affordable_units"
     },
     "mutual-housing-ny": {
@@ -274,12 +273,16 @@
       "url": "https://www.sterling23.com/?page=affordable"
     },
     "taxace-ny": {
-      "change_count": 0,
-      "fingerprint": "e9268bf166ea",
+      "change_count": 1,
+      "fingerprint": "17e687e812e7",
       "first_seen": "2026-12-08T08:46:30+00:00",
+      "last_changed": "2026-12-11T04:26:34+00:00",
+      "latest": [
+        "1058 Walton Ave. Unit 3C"
+      ],
       "mode": "listings",
       "name": "Taxace NY",
-      "status": "watching",
+      "status": "new",
       "url": "https://www.taxaceny.com/projects-8"
     },
     "tfc": {

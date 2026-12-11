@@ -28,14 +28,14 @@ Elevator Building: Yes
 Min Income: $101,178 - $198,510
 Rent $2,951
 Apply
-2187 Ryer Avenue. Unit 2B
+1058 Walton Ave. Unit 3C
 Bronx, NY
 Unit Size: Studio
-Rent: $2,832
+Rent: $2,835
 Utilities: Tenant's Responsibility
 Elevator Building: Yes
-Min Income: $97,098 - $176,410
-Rent $2,832
+Min Income: $97,200- $176,410
+Rent $2,835
 Apply
 2718 Church Avenue. Unit 3E
 Brooklyn, NY
@@ -329,7 +329,7 @@ bottom of page
 🔗 Available Units → https://www.taxaceny.com/projects-8
 🔗 Apply → https://forms.clickup.com/14203750/f/dhev6-8873/7YBOR67912I9V7B2ED
 🔗 Apply → https://forms.clickup.com/14203750/f/dhev6-30113/PT1S7N5D4I4C9UJD58
-🔗 Apply → https://forms.clickup.com/14203750/f/dhev6-29953/LWNVBJSYG4XRA2CLZ1
+🔗 Apply → https://forms.clickup.com/14203750/f/dhev6-30453/B1KXEC6P0RQA9O5ATN
 🔗 Apply → https://forms.clickup.com/14203750/f/dhev6-29093/O3ZOEAPES0OMJSYLQ1
 🔗 Apply → https://forms.clickup.com/14203750/f/dhev6-30073/VO9HWQDYYV5T2NN7PG
 🔗 Apply → https://forms.clickup.com/14203750/f/dhev6-28693/6F9KWT6V30SHSCZ24L
