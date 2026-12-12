@@ -23,7 +23,7 @@
       ],
       "mode": "listings",
       "name": "Affordable Living NYC (HPD)",
-      "status": "new",
+      "status": "watching",
       "url": "https://sites.google.com/affordablelivingnyc.com/hpd/home"
     },
     "afny": {
@@ -38,6 +38,7 @@
     },
     "ahg-leasing": {
       "change_count": 2,
+      "error": "HTTPSConnectionPool(host='ahgleasing.com', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='ahgleasing.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
       "fingerprint": "df7ea5b25074",
       "first_seen": "2026-12-08T21:20:18+00:00",
       "last_changed": "2026-12-11T21:54:50+00:00",
@@ -46,7 +47,7 @@
       ],
       "mode": "listings",
       "name": "AHG Leasing",
-      "status": "new",
+      "status": "error",
       "url": "https://ahgleasing.com/"
     },
     "bronx-pro-group": {
@@ -84,12 +85,17 @@
       "url": "https://east-village-homes-owner-llc.rentcafewebsite.com/floorplans.aspx"
     },
     "fifth-avenue-committee": {
-      "change_count": 0,
-      "fingerprint": "1bf28371c818",
+      "change_count": 1,
+      "fingerprint": "2c2a5868d5bd",
       "first_seen": "2026-12-08T08:46:30+00:00",
+      "last_changed": "2026-12-12T11:50:37+00:00",
+      "latest": [
+        "Please wait while your request is being verified..."
+      ],
       "mode": "listings",
       "name": "Fifth Avenue Committee",
-      "status": "watching",
+      "note": "Very little text found. This page may load its listings with JavaScript, which site-watch can't see.",
+      "status": "new",
       "url": "https://fifthave.org/re-rental-availabilities/"
     },
     "housing-partnership": {
@@ -306,11 +312,12 @@
     },
     "wavecrest-rentals": {
       "change_count": 0,
+      "error": "HTTPSConnectionPool(host='wavecrestrentals.com', port=443): Max retries exceeded with url: /section.php?id=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='wavecrestrentals.com', port=443) at 0x7b8f8a93dd60>, 'Connection to wavecrestrentals.com timed out. (connect timeout=30)'))",
       "fingerprint": "48b4aa3f88a6",
       "first_seen": "2026-12-08T21:20:18+00:00",
       "mode": "listings",
       "name": "Wavecrest Rentals",
-      "status": "watching",
+      "status": "error",
       "url": "https://wavecrestrentals.com/section.php?id=1"
     },
     "your-neighborhood-housing": {
