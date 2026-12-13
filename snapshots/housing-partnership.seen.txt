@@ -2,6 +2,8 @@
 *
 ,
 .
+0
+10
 10001
 130 Malcolm X Blvd, New York, NY 10026
 1336 Bedford Ave, Brooklyn, NY 11216
@@ -25,15 +27,18 @@
 AI Translation Disclaimer
 AMI Level
 AMI stands for Area Median Income, set annually by the U.S. Department of Housing and Urban Development (HUD). Affordable housing eligibility is based on a percentage of AMI for your area. For example, at 80% AMI in NYC, a single person can earn up to $90,720 per year.
+AMI stands for Area Median Income. The U.S. Department of Housing and Urban Development (HUD) sets it each year. In 2026, 80% of AMI for a one-person household in the New York City area is $95,040 per year. Each listing has its own income requirements.
 Accessibility
 Active
 Active Listing
 Active Listings
+Active listings can include apartments for rent and homes for purchase. Check each listing for the property type, income requirements, costs, and application instructions. Properties with no current vacancies are listed separately.
 Address
 Affordable Housing Guide
 All Rights Reserved
 Already signed up? Manage your preferences
 Applications are logged in the order in which they are received. Applicants who appear to qualify will be contacted to submit documents that verify their household size, identity of members of the household and household income.
+Ask a question about vacancies
 Bedford Arms
 Belle Gardens (Homeownership)
 Browse available affordable housing listings managed by the Housing Partnership.
@@ -49,12 +54,14 @@ Email address
 Events
 Evergreen Gardens
 Facebook
+Follow the instructions on the active listing. For help, call NYC Housing Partnership at (646) 217-3387. We log direct applications in the order we receive them. We contact applicants who appear to qualify to verify household size, identity, and income.
 Follow us
 For inquiries about current vacancies, please contact us.
 Frequently Asked Questions
 Gemma
 Get an email when a unit opens.
 Get vacancy alerts
+Homeownership
 Housing Partnership In the News
 How do I apply for an affordable housing vacancy?
 Instagram
@@ -62,10 +69,12 @@ Latest News
 LinkedIn
 Lyra
 NY
+NYC HPD 2026 Area Median Income chart
 NYC Housing Partnership
 New York
 News & Media
 No Vacancies
+No, Section 8 is not required. Eligibility depends on household size and income. For rentals, applicants with Section 8 vouchers or other qualifying rental subsidies may have minimum income requirements waived.
 No, Section 8 is not required. These are income-restricted units with eligibility based on household size and income relative to AMI levels. However, applicants with Section 8 vouchers or other qualifying rental subsidies may have minimum income requirements waived.
 Pathways to Asset Management and Housing Stability
 Pathways to Homeownership
@@ -74,6 +83,7 @@ Pathways to Housing Development
 Privacy Policy
 Properties With No Current Vacancies
 Renaissance HDFC (Homeownership)
+Rental
 Ruby
 Site Map
 Skip to main content
@@ -93,6 +103,7 @@ info@housingpartnership.com
 s
 |
 ©
+·
 🔗 (link) → https://www.housingpartnership.com/
 🔗 1515 Surf Avenue → https://www.housingpartnership.com/services/current-vacancies/1515-surf
 🔗 211 W. 29th St → https://www.housingpartnership.com/services/current-vacancies/211-w-29th-st
@@ -101,6 +112,7 @@ s
 🔗 Accessibility → https://www.housingpartnership.com/accessibility
 🔗 Affordable Housing Guide → https://www.housingpartnership.com/affordable-housing-nyc
 🔗 Already signed up? Manage your preferences → https://www.housingpartnership.com/vacancy-alerts
+🔗 Ask a question about vacancies → https://www.housingpartnership.com/contact?program=vacancy
 🔗 Bedford Arms → https://www.housingpartnership.com/services/current-vacancies/bedford-arms
 🔗 Belle Gardens (Homeownership) → https://www.housingpartnership.com/services/current-vacancies/belle-gardens
 🔗 Contact Us → https://www.housingpartnership.com/contact
@@ -115,6 +127,7 @@ s
 🔗 Latest News → https://www.housingpartnership.com/news
 🔗 LinkedIn → https://www.linkedin.com/feed/update/urn:li:activity:7508543214879035393
 🔗 Lyra → https://www.housingpartnership.com/services/current-vacancies/lyra
+🔗 NYC HPD 2026 Area Median Income chart → https://www.nyc.gov/site/hpd/services-and-information/area-median-income.page
 🔗 Pathways to Asset Management and Housing Stability → https://www.housingpartnership.com/services/pathways-to-asset-management
 🔗 Pathways to Homeownership → https://www.housingpartnership.com/services/pathways-to-homeownership
 🔗 Pathways to Housing Access → https://www.housingpartnership.com/services/pathways-to-housing-access
