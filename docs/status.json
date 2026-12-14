@@ -75,12 +75,14 @@
       "url": "https://www.clintonmanagement.com/availabilities/affordable/"
     },
     "east-village-homes-rentcafe": {
-      "change_count": 0,
-      "fingerprint": "65fd9d59bc5a",
+      "change_count": 1,
+      "fingerprint": "e4f74e388d10",
       "first_seen": "2026-12-08T08:46:30+00:00",
+      "last_changed": "2026-12-14T08:58:38+00:00",
+      "latest": [],
       "mode": "listings",
       "name": "East Village Homes (RentCafe)",
-      "status": "watching",
+      "status": "new",
       "url": "https://east-village-homes-owner-llc.rentcafewebsite.com/floorplans.aspx"
     },
     "fifth-avenue-committee": {
