@@ -1,6 +1,7 @@
 $2,653
 $2,658
 $3,160
+$3,369
 $3,423
 $5,096
 0
@@ -17,6 +18,7 @@ $5,096
 3D TOUR
 40 N 6TH ST, BROOKLYN, NY 11249
 410
+432
 4N
 517
 524
@@ -109,6 +111,7 @@ this floorplan
 🔗 $2,653 → https://www.mns.com/details/240428/rental/morris+heights/bronx
 🔗 $2,658 → https://www.mns.com/details/241095/rental/downtown+brooklyn/brooklyn
 🔗 $3,160 → https://www.mns.com/details/240777/rental/greenpoint/brooklyn
+🔗 $3,369 → https://www.mns.com/details/241052/rental/long+island+city/queens
 🔗 $3,423 → https://www.mns.com/details/241054/rental/greenpoint/brooklyn
 🔗 $3,423 → https://www.mns.com/details/241055/rental/greenpoint/brooklyn
 🔗 $3,423 → https://www.mns.com/details/241102/rental/greenpoint/brooklyn
@@ -117,6 +120,7 @@ this floorplan
 🔗 (link) → https://www.mns.com/contact
 🔗 (link) → https://www.mns.com/details/240428/rental/morris+heights/bronx
 🔗 (link) → https://www.mns.com/details/240777/rental/greenpoint/brooklyn
+🔗 (link) → https://www.mns.com/details/241052/rental/long+island+city/queens
 🔗 (link) → https://www.mns.com/details/241054/rental/greenpoint/brooklyn
 🔗 (link) → https://www.mns.com/details/241055/rental/greenpoint/brooklyn
 🔗 (link) → https://www.mns.com/details/241085/rental/long+island+city/queens
@@ -127,20 +131,24 @@ this floorplan
 🔗 0 → https://www.mns.com/details/241102/rental/greenpoint/brooklyn
 🔗 1 → https://www.mns.com/details/240428/rental/morris+heights/bronx
 🔗 1 → https://www.mns.com/details/240777/rental/greenpoint/brooklyn
+🔗 1 → https://www.mns.com/details/241052/rental/long+island+city/queens
 🔗 1 → https://www.mns.com/details/241054/rental/greenpoint/brooklyn
 🔗 1 → https://www.mns.com/details/241055/rental/greenpoint/brooklyn
 🔗 1 → https://www.mns.com/details/241085/rental/long+island+city/queens
 🔗 1 → https://www.mns.com/details/241095/rental/downtown+brooklyn/brooklyn
 🔗 1 → https://www.mns.com/details/241102/rental/greenpoint/brooklyn
 🔗 1730 Harrison AVE → https://www.mns.com/details/240428/rental/morris+heights/bronx
+🔗 2 → https://www.mns.com/details/241052/rental/long+island+city/queens
 🔗 2 → https://www.mns.com/details/241085/rental/long+island+city/queens
 🔗 202 → https://www.mns.com/details/240777/rental/greenpoint/brooklyn
 🔗 205 → https://www.mns.com/details/241085/rental/long+island+city/queens
 🔗 260 Gold ST → https://www.mns.com/details/241095/rental/downtown+brooklyn/brooklyn
 🔗 313 → https://www.mns.com/details/241055/rental/greenpoint/brooklyn
 🔗 313 → https://www.mns.com/details/241102/rental/greenpoint/brooklyn
+🔗 36-20 Steinway ST → https://www.mns.com/details/241052/rental/long+island+city/queens
 🔗 36-20 Steinway ST → https://www.mns.com/details/241085/rental/long+island+city/queens
 🔗 410 → https://www.mns.com/details/241095/rental/downtown+brooklyn/brooklyn
+🔗 432 → https://www.mns.com/details/241052/rental/long+island+city/queens
 🔗 4N → https://www.mns.com/details/240428/rental/morris+heights/bronx
 🔗 517 → https://www.mns.com/details/241095/rental/downtown+brooklyn/brooklyn
 🔗 524 → https://www.mns.com/details/241054/rental/greenpoint/brooklyn
@@ -176,6 +184,7 @@ this floorplan
 🔗 • Terrace → https://www.mns.com/details/241085/rental/long+island+city/queens
 🔗 • → https://www.mns.com/details/240428/rental/morris+heights/bronx
 🔗 • → https://www.mns.com/details/240777/rental/greenpoint/brooklyn
+🔗 • → https://www.mns.com/details/241052/rental/long+island+city/queens
 🔗 • → https://www.mns.com/details/241054/rental/greenpoint/brooklyn
 🔗 • → https://www.mns.com/details/241055/rental/greenpoint/brooklyn
 🔗 • → https://www.mns.com/details/241102/rental/greenpoint/brooklyn

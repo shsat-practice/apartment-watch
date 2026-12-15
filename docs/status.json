@@ -11,7 +11,7 @@
     },
     "affordable-living-nyc-hpd": {
       "change_count": 3,
-      "fingerprint": "e1b258f8a03d",
+      "fingerprint": "4da8be42ee37",
       "first_seen": "2026-12-08T08:46:30+00:00",
       "last_changed": "2026-12-11T21:54:50+00:00",
       "latest": [
@@ -37,16 +37,20 @@
       "url": "https://afny.org/re-rentals"
     },
     "ahg-leasing": {
-      "change_count": 2,
-      "fingerprint": "df7ea5b25074",
+      "change_count": 3,
+      "fingerprint": "2ef854ab0713",
       "first_seen": "2026-12-08T21:20:18+00:00",
-      "last_changed": "2026-12-11T21:54:50+00:00",
+      "last_changed": "2026-12-15T06:34:04+00:00",
       "latest": [
-        "December 11, 2026"
+        "December 14, 2026",
+        "Welcome to the Affordable Housing Group. We are currently accepting applications to fill moderate income vacancies and create a waiting list on a first come, first served basis for Tribeca Park. Clicking on the building name and address below will take you to the full advertisement.",
+        "MODERATE INCOME VACANCIES AND WAITING LIST",
+        "Tribeca Park at 400 Chambers Street, New York, NY 10282",
+        "Additionally, we have a low income housing opportunity for households containing at least one member with either a mobility impairment and/or a visual or hearing impairment. Clicking on the building name and address below will take you to the full advertisement."
       ],
       "mode": "listings",
       "name": "AHG Leasing",
-      "status": "watching",
+      "status": "new",
       "url": "https://ahgleasing.com/"
     },
     "bronx-pro-group": {
@@ -82,20 +86,24 @@
       "latest": [],
       "mode": "listings",
       "name": "East Village Homes (RentCafe)",
-      "status": "new",
+      "status": "watching",
       "url": "https://east-village-homes-owner-llc.rentcafewebsite.com/floorplans.aspx"
     },
     "fifth-avenue-committee": {
-      "change_count": 1,
-      "fingerprint": "1bf28371c818",
+      "change_count": 2,
+      "fingerprint": "0ac37469d8d8",
       "first_seen": "2026-12-08T08:46:30+00:00",
-      "last_changed": "2026-12-12T11:50:37+00:00",
+      "last_changed": "2026-12-15T06:34:04+00:00",
       "latest": [
-        "Please wait while your request is being verified..."
+        "3 Eleven",
+        "Unit 2121",
+        "$",
+        "1,124",
+        "41,862.51"
       ],
       "mode": "listings",
       "name": "Fifth Avenue Committee",
-      "status": "watching",
+      "status": "new",
       "url": "https://fifthave.org/re-rental-availabilities/"
     },
     "housing-partnership": {
@@ -195,16 +203,17 @@
       "url": "https://www.mickigarciarealty.com/"
     },
     "mns": {
-      "change_count": 2,
-      "fingerprint": "8e3699e13cad",
+      "change_count": 3,
+      "fingerprint": "19110dc7803d",
       "first_seen": "2026-12-08T08:46:30+00:00",
-      "last_changed": "2026-12-11T04:26:34+00:00",
+      "last_changed": "2026-12-15T06:34:04+00:00",
       "latest": [
-        "75 Dupont ST"
+        "432",
+        "$3,369"
       ],
       "mode": "listings",
       "name": "MNS",
-      "status": "watching",
+      "status": "new",
       "url": "https://www.mns.com/affordable_units"
     },
     "mutual-housing-ny": {

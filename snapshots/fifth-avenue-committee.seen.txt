@@ -1,3 +1,4 @@
+$
 $1,045
 $1,267
 $1,374.00
@@ -28,6 +29,7 @@ $97,485.26
 **Tenant must qualify for Section 8
 0%
 1 people
+1,124
 1-2 people
 1-3 people
 1-5 people
@@ -35,6 +37,8 @@ $97,485.26
 13
 2,000 Brooklyn Homes Campaign
 2-bedroom
+3 Eleven
+41,862.51
 5
 551 Warren Street, Brooklyn NY
 6
@@ -104,6 +108,7 @@ Sunset Ridge Apartments
 Terms of Use
 The Axel -539 Vanderbilt Avenue, Brooklyn NY
 Unit 1B
+Unit 2121
 Unit 2H
 Unit 2J
 Unit 3C
