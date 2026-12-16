@@ -23,7 +23,7 @@
       ],
       "mode": "listings",
       "name": "Affordable Living NYC (HPD)",
-      "status": "new",
+      "status": "watching",
       "url": "https://sites.google.com/affordablelivingnyc.com/hpd/home"
     },
     "afny": {
@@ -37,12 +37,12 @@
       "url": "https://afny.org/re-rentals"
     },
     "ahg-leasing": {
-      "change_count": 4,
-      "fingerprint": "73c37cc2cfca",
+      "change_count": 5,
+      "fingerprint": "23600bcf70bc",
       "first_seen": "2026-12-08T21:20:18+00:00",
-      "last_changed": "2026-12-16T02:55:17+00:00",
+      "last_changed": "2026-12-16T14:15:28+00:00",
       "latest": [
-        "December 15, 2026"
+        "December 16, 2026"
       ],
       "mode": "listings",
       "name": "AHG Leasing",
@@ -131,7 +131,7 @@
     },
     "ibis-portal": {
       "change_count": 0,
-      "error": "500 Server Error: OK for url: https://ibis.powerappsportals.com/",
+      "error": "403 Client Error: Site Disabled for url: https://ibis.powerappsportals.com/",
       "fingerprint": "1f593c98eab8",
       "first_seen": "2026-12-08T21:20:18+00:00",
       "mode": "listings",
@@ -188,7 +188,7 @@
       ],
       "mode": "listings",
       "name": "MGNY Consulting",
-      "status": "new",
+      "status": "watching",
       "url": "https://mgnyconsulting.com/listings/"
     },
     "micki-garcia-realty": {
@@ -304,7 +304,7 @@
       ],
       "mode": "listings",
       "name": "Taxace NY",
-      "status": "new",
+      "status": "watching",
       "url": "https://www.taxaceny.com/projects-8"
     },
     "tfc": {
