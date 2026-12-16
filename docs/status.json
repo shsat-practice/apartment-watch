@@ -10,20 +10,20 @@
       "url": "https://www.acjinternationalrealty.com/affordable-re-rentals"
     },
     "affordable-living-nyc-hpd": {
-      "change_count": 3,
-      "fingerprint": "4da8be42ee37",
+      "change_count": 4,
+      "fingerprint": "a8d58019904b",
       "first_seen": "2026-12-08T08:46:30+00:00",
-      "last_changed": "2026-12-11T21:54:50+00:00",
+      "last_changed": "2026-12-16T02:55:17+00:00",
       "latest": [
-        "38-27 32nd St.",
-        "$1,931.25",
-        "$71,837.14",
-        "$95,040.00",
-        "$108,560.00"
+        "733 Lincoln Place",
+        "Unit Size: 0 - 2",
+        "- 5",
+        "INCOME GUIDELINES - 2 BED $",
+        "4,518"
       ],
       "mode": "listings",
       "name": "Affordable Living NYC (HPD)",
-      "status": "watching",
+      "status": "new",
       "url": "https://sites.google.com/affordablelivingnyc.com/hpd/home"
     },
     "afny": {
@@ -37,16 +37,12 @@
       "url": "https://afny.org/re-rentals"
     },
     "ahg-leasing": {
-      "change_count": 3,
-      "fingerprint": "2ef854ab0713",
+      "change_count": 4,
+      "fingerprint": "73c37cc2cfca",
       "first_seen": "2026-12-08T21:20:18+00:00",
-      "last_changed": "2026-12-15T06:34:04+00:00",
+      "last_changed": "2026-12-16T02:55:17+00:00",
       "latest": [
-        "December 14, 2026",
-        "Welcome to the Affordable Housing Group. We are currently accepting applications to fill moderate income vacancies and create a waiting list on a first come, first served basis for Tribeca Park. Clicking on the building name and address below will take you to the full advertisement.",
-        "MODERATE INCOME VACANCIES AND WAITING LIST",
-        "Tribeca Park at 400 Chambers Street, New York, NY 10282",
-        "Additionally, we have a low income housing opportunity for households containing at least one member with either a mobility impairment and/or a visual or hearing impairment. Clicking on the building name and address below will take you to the full advertisement."
+        "December 15, 2026"
       ],
       "mode": "listings",
       "name": "AHG Leasing",
@@ -103,7 +99,7 @@
       ],
       "mode": "listings",
       "name": "Fifth Avenue Committee",
-      "status": "new",
+      "status": "watching",
       "url": "https://fifthave.org/re-rental-availabilities/"
     },
     "housing-partnership": {
@@ -135,11 +131,12 @@
     },
     "ibis-portal": {
       "change_count": 0,
+      "error": "500 Server Error: OK for url: https://ibis.powerappsportals.com/",
       "fingerprint": "1f593c98eab8",
       "first_seen": "2026-12-08T21:20:18+00:00",
       "mode": "listings",
       "name": "IBIS portal",
-      "status": "watching",
+      "status": "error",
       "url": "https://ibis.powerappsportals.com/"
     },
     "ihr-rentals": {
@@ -179,18 +176,19 @@
       "url": "https://larrismarketing.com/re-rentals"
     },
     "mgny-consulting": {
-      "change_count": 2,
-      "fingerprint": "0920f47449c2",
+      "change_count": 3,
+      "fingerprint": "aaee481bc0bb",
       "first_seen": "2026-12-08T08:46:30+00:00",
-      "last_changed": "2026-12-09T22:24:38+00:00",
+      "last_changed": "2026-12-16T02:55:17+00:00",
       "latest": [
-        "485 East 28th Street",
-        "485 East 28th Street, Brooklyn, NY 11210",
-        "$78,537 - $198,510"
+        "22 results",
+        "146-61 105 Avenue",
+        "146-61 105 Avenue, Queens, NY 11435",
+        "$118,869 - $198,510"
       ],
       "mode": "listings",
       "name": "MGNY Consulting",
-      "status": "watching",
+      "status": "new",
       "url": "https://mgnyconsulting.com/listings/"
     },
     "micki-garcia-realty": {
@@ -204,7 +202,7 @@
     },
     "mns": {
       "change_count": 3,
-      "fingerprint": "19110dc7803d",
+      "fingerprint": "dca981a5f905",
       "first_seen": "2026-12-08T08:46:30+00:00",
       "last_changed": "2026-12-15T06:34:04+00:00",
       "latest": [
@@ -213,7 +211,7 @@
       ],
       "mode": "listings",
       "name": "MNS",
-      "status": "new",
+      "status": "watching",
       "url": "https://www.mns.com/affordable_units"
     },
     "mutual-housing-ny": {
@@ -252,11 +250,12 @@
     },
     "sjp-ny": {
       "change_count": 0,
+      "error": "HTTPSConnectionPool(host='www.sjpny.com', port=443): Max retries exceeded with url: /affordable-rerentals (Caused by NameResolutionError(\"HTTPSConnection(host='www.sjpny.com', port=443): Failed to resolve 'www.sjpny.com' ([Errno -3] Temporary failure in name resolution)\"))",
       "fingerprint": "7eaf59257b83",
       "first_seen": "2026-12-08T08:46:30+00:00",
       "mode": "listings",
       "name": "SJP NY",
-      "status": "watching",
+      "status": "error",
       "url": "https://www.sjpny.com/affordable-rerentals"
     },
     "sois-real-estate-consulting": {
@@ -296,16 +295,16 @@
       "url": "https://www.sterling23.com/?page=affordable"
     },
     "taxace-ny": {
-      "change_count": 1,
-      "fingerprint": "17e687e812e7",
+      "change_count": 2,
+      "fingerprint": "cadf51dd8a1a",
       "first_seen": "2026-12-08T08:46:30+00:00",
-      "last_changed": "2026-12-11T04:26:34+00:00",
+      "last_changed": "2026-12-16T02:55:17+00:00",
       "latest": [
-        "1058 Walton Ave. Unit 3C"
+        "1309 Findlay Ave. Unit 4A"
       ],
       "mode": "listings",
       "name": "Taxace NY",
-      "status": "watching",
+      "status": "new",
       "url": "https://www.taxaceny.com/projects-8"
     },
     "tfc": {

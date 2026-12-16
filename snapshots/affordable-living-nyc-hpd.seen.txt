@@ -7,6 +7,7 @@ $103,235.00-$176,410.00
 $105,184.46
 $105,232.11
 $105,394.29
+$108,196.80
 $108,560.00
 $108,892.00-$154,440.00
 $108,892.00-$176,410.00
@@ -20,6 +21,8 @@ $122,160.00
 $122,298.00 -$176,410.00
 $122,503 - $154,440
 $122,503 - $176,410
+$126,412 - $154,440
+$126,412 - $176,410
 $131,142.86
 $131,898 - $154,440
 $131,898 - $176,410
@@ -27,6 +30,9 @@ $131,898 - $198,510
 $133,406 - $198,510
 $133,406 - $220,480
 $133,406 - $238,160
+$135,360 - $154,440
+$135,360 - $176,410
+$135,360 - $198,510
 $141,737.14
 $148,500.00.
 $151,440.00-$176,410.00
@@ -37,6 +43,10 @@ $154,440.00
 $159,086 - $176,410
 $159,086 - $220,480
 $159,086 - $238,160
+$162,446 - $176,410
+$162,446 - $198,510
+$162,446 - $220,480
+$162,446 - $238,160
 $169,625.00
 $175,166.00-$198,510.00
 $175,166.00-$220,480.00
@@ -61,6 +71,7 @@ $238,160.00
 $255,840.00
 $273,520.00
 $291,070.00
+$3,047.74
 $3,072.62
 $3,149.70
 $3,188.74
@@ -88,15 +99,21 @@ $97,531.20
 (rent increase may apply)
 *Listings are updated regularly. Please apply early to be considered under HPD’s first-come, first-served policy. Tax Solute supports HPD-approved Marketing Agents in the marketing and intake of affordable housing units.*
 , NY
+,543
+,784
 -
 - $176,410
 - $176,410.00
 - $198,510.00
 - $220,480.00
 - $238,160.00
+- 5
+-$108,560.00
+-$122,160.00
 -$154,440.00
 -$176,410.00
 -$198,510.00
+-$95,040.00
 -3
 .
 .00 -$154,440.00
@@ -110,6 +127,7 @@ $97,531.20
 1 PERSON $107,705.14 -$154,440.00
 1 PERSON $131,142.86 -$154,440.00
 1 PERSON $71,837.14 -$95,040.00
+1 person
 1-2
 1-3
 1140 Grant Ave.
@@ -137,6 +155,7 @@ $97,531.20
 2 PEOPLE $71,837.14 -$108,560.00
 2 PERSON $
 2 UNITS AVAILABLE!
+2 people
 2-5
 211 Nostrand Ave.
 214-33 41st. Ave.
@@ -157,6 +176,7 @@ $97,531.20
 3 PEOPLE $167,588.57 -$198,510.00
 3 PEOPLE $71,837.14 -$122,160.00
 3 PERSON
+3 people
 3,385
 3,661
 31 Little Nassau St.
@@ -169,6 +189,8 @@ $97,531.20
 4 PEOPLE $
 4 PEOPLE $115,605.94 - $220,480.00
 4 PEOPLE $167,588.57 -$198,510.00
+4 people
+4,518
 4-9
 4176.00
 423
@@ -177,9 +199,11 @@ $97,531.20
 5 PEOPLE $1
 5 PEOPLE $115,605.94 - $238,160.00
 5 PEOPLE $167,588.57 -$198,510.00
+5 People
 50,720
 52-22 Roosevelt Ave.
 532 Neptune Avenue
+540 Fulton St.
 595
 597 Grand Ave.
 6
@@ -190,6 +214,7 @@ $97,531.20
 7
 7 PEOPLE
 7 PEOPLE $167,588.57 -$198,510.00
+733 Lincoln Place
 8
 9
 909 Atlantic Ave.
@@ -221,6 +246,7 @@ Download application - 3 BED
 Download application - Studio
 Download the Application Form
 Embedded Files
+Feel free to reach out with any questions! 733Lincoln@taxsolute.com.
 Google Maps
 Household size:
 Household size: 1
@@ -233,9 +259,12 @@ Household size: 3-7
 How to Apply for Affordable Housing;
 INCOME GUIDELINES
 INCOME GUIDELINES -
+INCOME GUIDELINES - 1 BED $3
 INCOME GUIDELINES - 1 BED, $3,
+INCOME GUIDELINES - 2 BED $
 INCOME GUIDELINES - 2 BED,
 INCOME GUIDELINES - 2 BED, $4,
+INCOME GUIDELINES - Studio $3
 INCOME GUIDELINES - Studio, $
 INCOME GUIDELINES - Studio, $2,900
 Initial Lease-Up
@@ -283,6 +312,7 @@ UNIT VIDEO!
 Unit Size:
 Unit Size: 0
 Unit Size: 0 -
+Unit Size: 0 - 2
 Unit Size: 1
 Unit Size: 2
 Unit Size: 3
@@ -307,12 +337,15 @@ vailable!
 📝
 🔗 (link) → https://sites.google.com/affordablelivingnyc.com/hpd/home
 🔗 Download application - 1 BED → https://drive.google.com/file/d/1Os9RIVrwmcRRCCgqdNke6KVeNaA4L3hN/view
+🔗 Download application - 1 BED → https://drive.google.com/file/d/1WmHdRBv22N8QaFErkTHbNjD28OsTq0eW/view
 🔗 Download application - 1 BED → https://drive.google.com/file/d/1eNt0VrPUaBOBgUr7A6lQ37Ht-VmPVPuE/view?usp=sharing
 🔗 Download application - 2 BED → https://drive.google.com/file/d/1ITl_-lKQimsrwsNbT6p6nk8xoRdIXkXU/view?usp=sharing
 🔗 Download application - 2 BED → https://drive.google.com/file/d/1MBFFcpKCtBucBgo56jUKkVmpXmgr8bcQ/view
 🔗 Download application - 2 BED → https://drive.google.com/file/d/1QVBIEdECQXPzf6idk42QwVCCPSMBWRKa/view
+🔗 Download application - 2 BED → https://drive.google.com/file/d/1lzlry2UWHsmlJSVuetKURZUK-XOHq1dy/view
 🔗 Download application - 3 BED → https://drive.google.com/file/d/18NHfhYcjjBjenAGqUWJp5BuszsyPtM_g/view?usp=sharing
 🔗 Download application - Studio → https://drive.google.com/file/d/1MPrc6dvZ0yJOO6SWVHUfjPCmlr0NiTp4/view
+🔗 Download application - Studio → https://drive.google.com/file/d/1PYJgDTLOtLgcJ0_iNhU63154jmumS_ZU/view
 🔗 Download application - Studio → https://drive.google.com/file/d/1zB_O4LK4uTeDkelMBCOsAJsHW5kGKoEH/view?usp=sharing
 🔗 Download application → https://drive.google.com/file/d/101VbmhMtVxvBVvk5KUv8OkjlVQY1vc07/view
 🔗 Download application → https://drive.google.com/file/d/16_FPtjqXIxkeRE2BkzuR3GT_oRnzQsQr/view
@@ -323,6 +356,7 @@ vailable!
 🔗 Download application → https://drive.google.com/file/d/1LSX4vX2AkorCcZAUlaLi0cwVPHVh5XyT/view
 🔗 Download application → https://drive.google.com/file/d/1O6vuOqMnjnvanAmNTmP8pCsecEyfPi2J/view
 🔗 Download application → https://drive.google.com/file/d/1TEcKzoBxTFjTlvT71SjvC5epN_m42p7T/view
+🔗 Download application → https://drive.google.com/file/d/1TwXqRHRBsg5HGvCd5cZihjRAweo9OgkQ/view
 🔗 Download application → https://drive.google.com/file/d/1VwyheVGABIte4RD_NykKFmef7KjmmJgN/view
 🔗 Download application → https://drive.google.com/file/d/1XXsHfuxvaXVga8ERBQ9N6lr218EH9CXm/view
 🔗 Download application → https://drive.google.com/file/d/1XY_R6QjcYpkyrYkKhImijDXoQ5pZEz9I/view?usp=sharing
