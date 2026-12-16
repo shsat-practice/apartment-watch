@@ -52,15 +52,16 @@ Current Vacancies
 Browse available affordable housing listings managed by the Housing Partnership.
 For inquiries about current vacancies, please contact us.
 Renaissance HDFC (Homeownership)
+540 Waverly
 Belle Gardens (Homeownership)
-2
+3
 Active Listings
 Rental
-0
+1
 Homeownership
 2
 No Vacancies
-10
+9
 Get an email when a unit opens.
 Tell us about your household and where you would like to live. After you verify your email, we can send openings that match your preferences.
 Email address
@@ -77,6 +78,15 @@ Address
 View Details
 Active
 ·
+Rental
+540 Waverly
+Address
+540 Waverly Ave, Brooklyn, NY 11238
+AMI Level
+80%, 130%
+View Details
+Active
+·
 Homeownership
 Belle Gardens (Homeownership)
 Address
@@ -87,8 +97,6 @@ View Details
 Properties With No Current Vacancies
 211 W. 29th St
 211 West 29th Street, New York, NY 10001
-540 Waverly
-540 Waverly Ave, Brooklyn, NY 11238
 Bedford Arms
 1336 Bedford Ave, Brooklyn, NY 11216
 Gemma
@@ -142,10 +150,10 @@ No, Section 8 is not required. Eligibility depends on household size and income.
 🔗 Accessibility → https://www.housingpartnership.com/accessibility
 🔗 Site Map → https://www.housingpartnership.com/sitemap
 🔗 Renaissance HDFC (Homeownership) → https://www.housingpartnership.com/services/current-vacancies/renaissance-hdfc
+🔗 540 Waverly → https://www.housingpartnership.com/services/current-vacancies/540-waverly
 🔗 Belle Gardens (Homeownership) → https://www.housingpartnership.com/services/current-vacancies/belle-gardens
 🔗 Already signed up? Manage your preferences → https://www.housingpartnership.com/vacancy-alerts
 🔗 211 W. 29th St → https://www.housingpartnership.com/services/current-vacancies/211-w-29th-st
-🔗 540 Waverly → https://www.housingpartnership.com/services/current-vacancies/540-waverly
 🔗 Bedford Arms → https://www.housingpartnership.com/services/current-vacancies/bedford-arms
 🔗 Gemma → https://www.housingpartnership.com/services/current-vacancies/gemma
 🔗 Ruby → https://www.housingpartnership.com/services/current-vacancies/ruby

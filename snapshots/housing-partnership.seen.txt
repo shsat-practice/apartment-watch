@@ -3,6 +3,7 @@
 ,
 .
 0
+1
 10
 10001
 130 Malcolm X Blvd, New York, NY 10026
@@ -17,12 +18,15 @@
 241 West 28th Street, New York, NY 10001
 253 West 35th Street, 3rd Floor
 2925 West 16th Street, Brooklyn, NY 11224
+3
 310 Clarkson Ave, Brooklyn, NY 11226
 43-12 Hunter Street, Long Island City, New York 11101
 54 Noll Street and 123 Melrose Street, Brooklyn, NY 11206
 540 Waverly
 540 Waverly Ave, Brooklyn, NY 11238
 555 West 38th Street, New York, NY, 10018
+80%, 130%
+9
 90%, 110%, 130%
 AI Translation Disclaimer
 AMI Level
