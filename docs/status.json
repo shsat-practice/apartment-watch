@@ -10,31 +10,28 @@
       "url": "https://www.acjinternationalrealty.com/affordable-re-rentals"
     },
     "affordable-living-nyc-hpd": {
-      "change_count": 4,
-      "fingerprint": "a8d58019904b",
+      "change_count": 5,
+      "fingerprint": "2d294251b25e",
       "first_seen": "2026-12-08T08:46:30+00:00",
-      "last_changed": "2026-12-16T02:55:17+00:00",
+      "last_changed": "2026-12-17T21:10:52+00:00",
       "latest": [
-        "733 Lincoln Place",
-        "Unit Size: 0 - 2",
-        "- 5",
-        "INCOME GUIDELINES - 2 BED $",
-        "4,518"
+        "67 Herkimer",
+        "$2,361.28",
+        "$88,226.74"
       ],
       "mode": "listings",
       "name": "Affordable Living NYC (HPD)",
-      "status": "watching",
+      "status": "new",
       "url": "https://sites.google.com/affordablelivingnyc.com/hpd/home"
     },
     "afny": {
       "change_count": 0,
-      "error": "403 Client Error: Forbidden for url: https://afny.org/re-rentals",
       "fingerprint": "01ba4719c80b",
       "first_seen": "2026-12-08T08:46:30+00:00",
       "mode": "listings",
       "name": "AFNY",
       "note": "Very little text found. This page may load its listings with JavaScript, which site-watch can't see.",
-      "status": "error",
+      "status": "watching",
       "url": "https://afny.org/re-rentals"
     },
     "ahg-leasing": {
@@ -121,13 +118,12 @@
     },
     "iafford-ny": {
       "change_count": 0,
-      "error": "403 Client Error: Forbidden for url: https://iaffordny.com/re-rentals",
       "fingerprint": "01ba4719c80b",
       "first_seen": "2026-12-08T08:46:30+00:00",
       "mode": "listings",
       "name": "iAfford NY",
       "note": "Very little text found. This page may load its listings with JavaScript, which site-watch can't see.",
-      "status": "error",
+      "status": "watching",
       "url": "https://iaffordny.com/re-rentals"
     },
     "ibis-portal": {
@@ -250,7 +246,7 @@
       ],
       "mode": "listings",
       "name": "Settlement Housing Fund",
-      "status": "new",
+      "status": "watching",
       "url": "https://www.settlementhousingfund.org/find-housing/"
     },
     "sjp-ny": {
@@ -323,12 +319,14 @@
       "url": "https://tfc.com/about/affordable-re-rentals"
     },
     "the-bridge": {
-      "change_count": 0,
-      "fingerprint": "0a53e793dda1",
+      "change_count": 1,
+      "fingerprint": "4fb57b982b32",
       "first_seen": "2026-12-08T08:46:30+00:00",
+      "last_changed": "2026-12-17T21:10:52+00:00",
+      "latest": [],
       "mode": "listings",
       "name": "The Bridge",
-      "status": "watching",
+      "status": "new",
       "url": "https://www.thebridgeny.org/news-and-media"
     },
     "wavecrest-rentals": {
