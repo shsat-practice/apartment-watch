@@ -38,6 +38,7 @@
     },
     "ahg-leasing": {
       "change_count": 5,
+      "error": "HTTPSConnectionPool(host='ahgleasing.com', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='ahgleasing.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
       "fingerprint": "23600bcf70bc",
       "first_seen": "2026-12-08T21:20:18+00:00",
       "last_changed": "2026-12-16T14:15:28+00:00",
@@ -46,7 +47,7 @@
       ],
       "mode": "listings",
       "name": "AHG Leasing",
-      "status": "watching",
+      "status": "error",
       "url": "https://ahgleasing.com/"
     },
     "bronx-pro-group": {
@@ -115,7 +116,7 @@
       ],
       "mode": "listings",
       "name": "Housing Partnership",
-      "status": "new",
+      "status": "watching",
       "url": "https://www.housingpartnership.com/services/current-vacancies"
     },
     "iafford-ny": {
@@ -249,7 +250,7 @@
     },
     "sjp-ny": {
       "change_count": 0,
-      "error": "HTTPSConnectionPool(host='www.sjpny.com', port=443): Max retries exceeded with url: /affordable-rerentals (Caused by NameResolutionError(\"HTTPSConnection(host='www.sjpny.com', port=443): Failed to resolve 'www.sjpny.com' ([Errno -3] Temporary failure in name resolution)\"))",
+      "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
       "fingerprint": "7eaf59257b83",
       "first_seen": "2026-12-08T08:46:30+00:00",
       "mode": "listings",
