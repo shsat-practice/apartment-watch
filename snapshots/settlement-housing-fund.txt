@@ -11,7 +11,7 @@ donate
 Search
 About Us
 Board of Directors
-Staff
+Senior Team
 Financials
 Partners & Funders
 Careers
@@ -245,7 +245,7 @@ privacy policy
 🔗 social → https://www.linkedin.com/company/settlement-housing-fund-inc-/
 🔗 About Us → https://www.settlementhousingfund.org/about-us/
 🔗 Board of Directors → https://www.settlementhousingfund.org/board/
-🔗 Staff → https://www.settlementhousingfund.org/staff/
+🔗 Senior Team → https://www.settlementhousingfund.org/senior-team/
 🔗 Financials → https://www.settlementhousingfund.org/financials/
 🔗 Partners & Funders → https://www.settlementhousingfund.org/partners-funders/
 🔗 Careers → https://www.settlementhousingfund.org/careers/

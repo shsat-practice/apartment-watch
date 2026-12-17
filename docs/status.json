@@ -28,12 +28,13 @@
     },
     "afny": {
       "change_count": 0,
+      "error": "403 Client Error: Forbidden for url: https://afny.org/re-rentals",
       "fingerprint": "01ba4719c80b",
       "first_seen": "2026-12-08T08:46:30+00:00",
       "mode": "listings",
       "name": "AFNY",
       "note": "Very little text found. This page may load its listings with JavaScript, which site-watch can't see.",
-      "status": "watching",
+      "status": "error",
       "url": "https://afny.org/re-rentals"
     },
     "ahg-leasing": {
@@ -120,12 +121,13 @@
     },
     "iafford-ny": {
       "change_count": 0,
+      "error": "403 Client Error: Forbidden for url: https://iaffordny.com/re-rentals",
       "fingerprint": "01ba4719c80b",
       "first_seen": "2026-12-08T08:46:30+00:00",
       "mode": "listings",
       "name": "iAfford NY",
       "note": "Very little text found. This page may load its listings with JavaScript, which site-watch can't see.",
-      "status": "watching",
+      "status": "error",
       "url": "https://iaffordny.com/re-rentals"
     },
     "ibis-portal": {
@@ -239,12 +241,16 @@
       "url": "https://riseboro.org/housing/woodlawn-senior-living/"
     },
     "settlement-housing-fund": {
-      "change_count": 0,
-      "fingerprint": "574e0ed117f4",
+      "change_count": 1,
+      "fingerprint": "aaa631196097",
       "first_seen": "2026-12-08T08:46:30+00:00",
+      "last_changed": "2026-12-17T16:30:11+00:00",
+      "latest": [
+        "Senior Team"
+      ],
       "mode": "listings",
       "name": "Settlement Housing Fund",
-      "status": "watching",
+      "status": "new",
       "url": "https://www.settlementhousingfund.org/find-housing/"
     },
     "sjp-ny": {
