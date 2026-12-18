@@ -251,12 +251,11 @@
     },
     "sjp-ny": {
       "change_count": 0,
-      "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
       "fingerprint": "7eaf59257b83",
       "first_seen": "2026-12-08T08:46:30+00:00",
       "mode": "listings",
       "name": "SJP NY",
-      "status": "error",
+      "status": "watching",
       "url": "https://www.sjpny.com/affordable-rerentals"
     },
     "sois-real-estate-consulting": {
