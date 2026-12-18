@@ -86,7 +86,7 @@
     },
     "fifth-avenue-committee": {
       "change_count": 2,
-      "fingerprint": "0ac37469d8d8",
+      "fingerprint": "2c2a5868d5bd",
       "first_seen": "2026-12-08T08:46:30+00:00",
       "last_changed": "2026-12-15T06:34:04+00:00",
       "latest": [
@@ -98,6 +98,7 @@
       ],
       "mode": "listings",
       "name": "Fifth Avenue Committee",
+      "note": "Very little text found. This page may load its listings with JavaScript, which site-watch can't see.",
       "status": "watching",
       "url": "https://fifthave.org/re-rental-availabilities/"
     },
@@ -239,7 +240,7 @@
     },
     "settlement-housing-fund": {
       "change_count": 1,
-      "fingerprint": "aaa631196097",
+      "fingerprint": "21b1af73b0f2",
       "first_seen": "2026-12-08T08:46:30+00:00",
       "last_changed": "2026-12-17T16:30:11+00:00",
       "latest": [
@@ -331,7 +332,7 @@
     },
     "wavecrest-rentals": {
       "change_count": 0,
-      "error": "HTTPSConnectionPool(host='wavecrestrentals.com', port=443): Max retries exceeded with url: /section.php?id=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='wavecrestrentals.com', port=443) at 0x7f2329d09fd0>, 'Connection to wavecrestrentals.com timed out. (connect timeout=30)'))",
+      "error": "HTTPSConnectionPool(host='wavecrestrentals.com', port=443): Max retries exceeded with url: /section.php?id=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='wavecrestrentals.com', port=443) at 0x7feded5dc470>, 'Connection to wavecrestrentals.com timed out. (connect timeout=30)'))",
       "fingerprint": "48b4aa3f88a6",
       "first_seen": "2026-12-08T21:20:18+00:00",
       "mode": "listings",
