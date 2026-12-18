@@ -35,16 +35,16 @@
       "url": "https://afny.org/re-rentals"
     },
     "ahg-leasing": {
-      "change_count": 5,
-      "fingerprint": "23600bcf70bc",
+      "change_count": 6,
+      "fingerprint": "b4aa121202f8",
       "first_seen": "2026-12-08T21:20:18+00:00",
-      "last_changed": "2026-12-16T14:15:28+00:00",
+      "last_changed": "2026-12-18T13:48:04+00:00",
       "latest": [
-        "December 16, 2026"
+        "December 18, 2026"
       ],
       "mode": "listings",
       "name": "AHG Leasing",
-      "status": "watching",
+      "status": "new",
       "url": "https://ahgleasing.com/"
     },
     "bronx-pro-group": {
