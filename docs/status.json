@@ -26,17 +26,17 @@
     },
     "afny": {
       "change_count": 0,
+      "error": "403 Client Error: Forbidden for url: https://afny.org/re-rentals",
       "fingerprint": "01ba4719c80b",
       "first_seen": "2026-12-08T08:46:30+00:00",
       "mode": "listings",
       "name": "AFNY",
       "note": "Very little text found. This page may load its listings with JavaScript, which site-watch can't see.",
-      "status": "watching",
+      "status": "error",
       "url": "https://afny.org/re-rentals"
     },
     "ahg-leasing": {
       "change_count": 6,
-      "error": "HTTPSConnectionPool(host='ahgleasing.com', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='ahgleasing.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
       "fingerprint": "b4aa121202f8",
       "first_seen": "2026-12-08T21:20:18+00:00",
       "last_changed": "2026-12-18T13:48:04+00:00",
@@ -45,7 +45,7 @@
       ],
       "mode": "listings",
       "name": "AHG Leasing",
-      "status": "error",
+      "status": "watching",
       "url": "https://ahgleasing.com/"
     },
     "bronx-pro-group": {
@@ -86,7 +86,7 @@
     },
     "fifth-avenue-committee": {
       "change_count": 2,
-      "fingerprint": "2c2a5868d5bd",
+      "fingerprint": "0ac37469d8d8",
       "first_seen": "2026-12-08T08:46:30+00:00",
       "last_changed": "2026-12-15T06:34:04+00:00",
       "latest": [
@@ -98,7 +98,6 @@
       ],
       "mode": "listings",
       "name": "Fifth Avenue Committee",
-      "note": "Very little text found. This page may load its listings with JavaScript, which site-watch can't see.",
       "status": "watching",
       "url": "https://fifthave.org/re-rental-availabilities/"
     },
@@ -120,12 +119,13 @@
     },
     "iafford-ny": {
       "change_count": 0,
+      "error": "403 Client Error: Forbidden for url: https://iaffordny.com/re-rentals",
       "fingerprint": "01ba4719c80b",
       "first_seen": "2026-12-08T08:46:30+00:00",
       "mode": "listings",
       "name": "iAfford NY",
       "note": "Very little text found. This page may load its listings with JavaScript, which site-watch can't see.",
-      "status": "watching",
+      "status": "error",
       "url": "https://iaffordny.com/re-rentals"
     },
     "ibis-portal": {
@@ -332,12 +332,11 @@
     },
     "wavecrest-rentals": {
       "change_count": 0,
-      "error": "HTTPSConnectionPool(host='wavecrestrentals.com', port=443): Max retries exceeded with url: /section.php?id=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='wavecrestrentals.com', port=443) at 0x7feded5dc470>, 'Connection to wavecrestrentals.com timed out. (connect timeout=30)'))",
       "fingerprint": "48b4aa3f88a6",
       "first_seen": "2026-12-08T21:20:18+00:00",
       "mode": "listings",
       "name": "Wavecrest Rentals",
-      "status": "error",
+      "status": "watching",
       "url": "https://wavecrestrentals.com/section.php?id=1"
     },
     "your-neighborhood-housing": {
