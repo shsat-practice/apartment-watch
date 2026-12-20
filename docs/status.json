@@ -86,7 +86,7 @@
     },
     "fifth-avenue-committee": {
       "change_count": 2,
-      "fingerprint": "0ac37469d8d8",
+      "fingerprint": "2c2a5868d5bd",
       "first_seen": "2026-12-08T08:46:30+00:00",
       "last_changed": "2026-12-15T06:34:04+00:00",
       "latest": [
@@ -98,6 +98,7 @@
       ],
       "mode": "listings",
       "name": "Fifth Avenue Committee",
+      "note": "Very little text found. This page may load its listings with JavaScript, which site-watch can't see.",
       "status": "watching",
       "url": "https://fifthave.org/re-rental-availabilities/"
     },
