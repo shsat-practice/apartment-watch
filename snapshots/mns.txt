@@ -19,11 +19,9 @@ UNITS
 New York City is committed to the principle of inclusivity in all of its neighborhoods, including supporting New Yorkers to reside in neighborhoods of their choice, regardless of their neighborhood of origin and regardless of the neighborhood into which they want to move.
 Availability
 Neighborhood
-Downtown Brooklyn
 Long Island City
 Morris Heights
 Buildings
-260 Gold ST
 36-20 Steinway ST
 1730 Harrison AVE
 Bedrooms
@@ -50,14 +48,6 @@ Video
 1
 1
 $2,653
-260 Gold ST
-517
-410
-•
-Balcony
-1
-1
-$2,658
 36-20 Steinway ST
 432
 •
@@ -139,12 +129,6 @@ Thank you for your feedback
 🔗 • → https://www.mns.com/details/240428/rental/morris+heights/bronx
 🔗 1 → https://www.mns.com/details/240428/rental/morris+heights/bronx
 🔗 $2,653 → https://www.mns.com/details/240428/rental/morris+heights/bronx
-🔗 260 Gold ST → https://www.mns.com/details/241095/rental/downtown+brooklyn/brooklyn
-🔗 517 → https://www.mns.com/details/241095/rental/downtown+brooklyn/brooklyn
-🔗 410 → https://www.mns.com/details/241095/rental/downtown+brooklyn/brooklyn
-🔗 • Balcony → https://www.mns.com/details/241095/rental/downtown+brooklyn/brooklyn
-🔗 1 → https://www.mns.com/details/241095/rental/downtown+brooklyn/brooklyn
-🔗 $2,658 → https://www.mns.com/details/241095/rental/downtown+brooklyn/brooklyn
 🔗 36-20 Steinway ST → https://www.mns.com/details/241052/rental/long+island+city/queens
 🔗 432 → https://www.mns.com/details/241052/rental/long+island+city/queens
 🔗 (link) → https://www.mns.com/details/241052/rental/long+island+city/queens
