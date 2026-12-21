@@ -287,11 +287,12 @@
     },
     "sterling-23": {
       "change_count": 0,
+      "error": "522 Server Error: <none> for url: https://www.sterling23.com/?page=affordable",
       "fingerprint": "9e6cdb9db3c3",
       "first_seen": "2026-12-08T08:46:30+00:00",
       "mode": "listings",
       "name": "Sterling 23",
-      "status": "watching",
+      "status": "error",
       "url": "https://www.sterling23.com/?page=affordable"
     },
     "taxace-ny": {
