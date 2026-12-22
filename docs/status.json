@@ -26,12 +26,13 @@
     },
     "afny": {
       "change_count": 0,
+      "error": "403 Client Error: Forbidden for url: https://afny.org/re-rentals",
       "fingerprint": "01ba4719c80b",
       "first_seen": "2026-12-08T08:46:30+00:00",
       "mode": "listings",
       "name": "AFNY",
       "note": "Very little text found. This page may load its listings with JavaScript, which site-watch can't see.",
-      "status": "watching",
+      "status": "error",
       "url": "https://afny.org/re-rentals"
     },
     "ahg-leasing": {
@@ -118,12 +119,13 @@
     },
     "iafford-ny": {
       "change_count": 0,
+      "error": "403 Client Error: Forbidden for url: https://iaffordny.com/re-rentals",
       "fingerprint": "01ba4719c80b",
       "first_seen": "2026-12-08T08:46:30+00:00",
       "mode": "listings",
       "name": "iAfford NY",
       "note": "Very little text found. This page may load its listings with JavaScript, which site-watch can't see.",
-      "status": "watching",
+      "status": "error",
       "url": "https://iaffordny.com/re-rentals"
     },
     "ibis-portal": {
@@ -199,7 +201,7 @@
     },
     "mns": {
       "change_count": 3,
-      "fingerprint": "795a1c91fa91",
+      "fingerprint": "9d68f5126876",
       "first_seen": "2026-12-08T08:46:30+00:00",
       "last_changed": "2026-12-15T06:34:04+00:00",
       "latest": [
