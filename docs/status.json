@@ -250,12 +250,17 @@
       "url": "https://www.settlementhousingfund.org/find-housing/"
     },
     "sjp-ny": {
-      "change_count": 0,
-      "fingerprint": "7eaf59257b83",
+      "change_count": 1,
+      "fingerprint": "c3e79ff1b745",
       "first_seen": "2026-12-08T08:46:30+00:00",
+      "last_changed": "2026-12-22T06:38:52+00:00",
+      "latest": [
+        "December 21, 2026",
+        "Available Re-Rental Apartment in East Flatbush, Brooklyn"
+      ],
       "mode": "listings",
       "name": "SJP NY",
-      "status": "watching",
+      "status": "new",
       "url": "https://www.sjpny.com/affordable-rerentals"
     },
     "sois-real-estate-consulting": {
