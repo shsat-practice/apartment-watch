@@ -19,7 +19,7 @@
       ],
       "mode": "listings",
       "name": "Affordable Living NYC (HPD)",
-      "status": "new",
+      "status": "watching",
       "url": "https://sites.google.com/affordablelivingnyc.com/hpd/home"
     },
     "afny": {
@@ -72,13 +72,14 @@
     },
     "east-village-homes-rentcafe": {
       "change_count": 1,
+      "error": "403 Client Error: Forbidden for url: https://east-village-homes-owner-llc.rentcafewebsite.com/floorplans.aspx",
       "fingerprint": "e4f74e388d10",
       "first_seen": "2026-12-08T08:46:30+00:00",
       "last_changed": "2026-12-14T08:58:38+00:00",
       "latest": [],
       "mode": "listings",
       "name": "East Village Homes (RentCafe)",
-      "status": "watching",
+      "status": "error",
       "url": "https://east-village-homes-owner-llc.rentcafewebsite.com/floorplans.aspx"
     },
     "fifth-avenue-committee": {
@@ -126,7 +127,7 @@
     },
     "ibis-portal": {
       "change_count": 0,
-      "error": "403 Client Error: Site Disabled for url: https://ibis.powerappsportals.com/",
+      "error": "HTTPSConnectionPool(host='ibis.powerappsportals.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='ibis.powerappsportals.com', port=443): Failed to resolve 'ibis.powerappsportals.com' ([Errno -2] Name or service not known)\"))",
       "fingerprint": "1f593c98eab8",
       "first_seen": "2026-12-08T21:20:18+00:00",
       "mode": "listings",
@@ -311,7 +312,7 @@
       ],
       "mode": "listings",
       "name": "Taxace NY",
-      "status": "new",
+      "status": "watching",
       "url": "https://www.taxaceny.com/projects-8"
     },
     "tfc": {
