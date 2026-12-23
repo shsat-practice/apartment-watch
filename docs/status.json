@@ -172,19 +172,18 @@
       "url": "https://larrismarketing.com/re-rentals"
     },
     "mgny-consulting": {
-      "change_count": 3,
-      "fingerprint": "aaee481bc0bb",
+      "change_count": 4,
+      "fingerprint": "2eeedcc6f117",
       "first_seen": "2026-12-08T08:46:30+00:00",
-      "last_changed": "2026-12-16T02:55:17+00:00",
+      "last_changed": "2026-12-23T16:33:32+00:00",
       "latest": [
-        "22 results",
-        "146-61 105 Avenue",
-        "146-61 105 Avenue, Queens, NY 11435",
-        "$118,869 - $198,510"
+        "36 India Street Apartments",
+        "32 India Street, Brooklyn, NY 11222",
+        "$131,898 - $198,510"
       ],
       "mode": "listings",
       "name": "MGNY Consulting",
-      "status": "watching",
+      "status": "new",
       "url": "https://mgnyconsulting.com/listings/"
     },
     "micki-garcia-realty": {
