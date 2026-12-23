@@ -30,6 +30,7 @@ $98,572 - $238,160
 146-61 105 Avenue
 146-61 105 Avenue, Queens, NY 11435
 2
+2 Units
 21 results
 2164 Hughes Avenue Apartments
 2164 Hughes Avenue, Bronx, NY 10457
@@ -92,6 +93,7 @@ The Bronx
 🔗 (link) → https://www.linkedin.com/company/mgny-consulting-corp/
 🔗 109 East 9th Street, Ground Floor New York, NY 10003 → https://www.google.com/maps/place/109+E+9th+St,+New+York,+NY+10003,+USA/@40.7305083,-73.9921014,17z/data=!3m1!4b1!4m5!3m4!1s0x89c2599beebe5c29:0x5c14b124d8b44cff!8m2!3d40.7305043!4d-73.9899127
 🔗 111 Willoughby Street 111 Willoughby Street, Brooklyn NY 11201 $149,040 - $238,160 1 Unit → https://mgnyconsulting.com/listing/111-willoughby-street/
+🔗 111 Willoughby Street 111 Willoughby Street, Brooklyn NY 11201 $149,040 - $238,160 2 Units → https://mgnyconsulting.com/listing/111-willoughby-street/
 🔗 1215 Fulton Street aka 12 Halsey Street 12 Halsey Street, Brooklyn, New York $126,583 - $198,510 3 Units → https://mgnyconsulting.com/listing/1215-fulton-street-aka-12-halsey-street/
 🔗 1295 Rodman Place Apartments 1295 Rodman Place, Bronx, NY 10460 $110,675 - $198,510 1 Unit → https://mgnyconsulting.com/listing/1295-rodman-place-apartments/
 🔗 146-61 105 Avenue 146-61 105 Avenue, Queens, NY 11435 $118,869 - $198,510 1 Unit → https://mgnyconsulting.com/listing/146-61-105-avenue/

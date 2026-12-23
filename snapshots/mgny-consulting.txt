@@ -52,7 +52,7 @@ $110,675 - $198,510
 111 Willoughby Street
 111 Willoughby Street, Brooklyn NY 11201
 $149,040 - $238,160
-1 Unit
+2 Units
 2423 Barker Avenue Apartments
 2423 Barker Avenue Bronx, NY 10467
 $127,132 - $198,510
@@ -111,7 +111,7 @@ Subscribe
 🔗 2180 Arthur Avenue 2180 Arthur Avenue, Bronx, NY 10457 $115,771 - $198,510 1 Unit → https://mgnyconsulting.com/listing/2180-arthur-avenue/
 🔗 House 55 Apartments 55 Willoughby St, Brooklyn, NY 11201 $126,412 - $198,510 46 Units → https://mgnyconsulting.com/listing/house-55-apartments/
 🔗 1295 Rodman Place Apartments 1295 Rodman Place, Bronx, NY 10460 $110,675 - $198,510 1 Unit → https://mgnyconsulting.com/listing/1295-rodman-place-apartments/
-🔗 111 Willoughby Street 111 Willoughby Street, Brooklyn NY 11201 $149,040 - $238,160 1 Unit → https://mgnyconsulting.com/listing/111-willoughby-street/
+🔗 111 Willoughby Street 111 Willoughby Street, Brooklyn NY 11201 $149,040 - $238,160 2 Units → https://mgnyconsulting.com/listing/111-willoughby-street/
 🔗 2423 Barker Avenue Apartments 2423 Barker Avenue Bronx, NY 10467 $127,132 - $198,510 1 Unit → https://mgnyconsulting.com/listing/2423-barker-avenue-apartments/
 🔗 1215 Fulton Street aka 12 Halsey Street 12 Halsey Street, Brooklyn, New York $126,583 - $198,510 3 Units → https://mgnyconsulting.com/listing/1215-fulton-street-aka-12-halsey-street/
 🔗 (link) → https://www.facebook.com/Mgnyconsulting

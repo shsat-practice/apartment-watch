@@ -10,16 +10,20 @@
       "url": "https://www.acjinternationalrealty.com/affordable-re-rentals"
     },
     "affordable-living-nyc-hpd": {
-      "change_count": 6,
-      "fingerprint": "a81250799702",
+      "change_count": 7,
+      "fingerprint": "0022c0d591a2",
       "first_seen": "2026-12-08T08:46:30+00:00",
-      "last_changed": "2026-12-23T01:20:14+00:00",
+      "last_changed": "2026-12-23T21:55:17+00:00",
       "latest": [
-        "$2,164.04"
+        "Feel free to reach out with any questions!",
+        "Phone: #929-484-1533, Email: 532neptune@taxsolute.com",
+        "$2,082.80\\",
+        "$76,656.00",
+        "$2,579.32"
       ],
       "mode": "listings",
       "name": "Affordable Living NYC (HPD)",
-      "status": "watching",
+      "status": "new",
       "url": "https://sites.google.com/affordablelivingnyc.com/hpd/home"
     },
     "afny": {
@@ -34,6 +38,7 @@
     },
     "ahg-leasing": {
       "change_count": 6,
+      "error": "HTTPSConnectionPool(host='ahgleasing.com', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='ahgleasing.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
       "fingerprint": "b4aa121202f8",
       "first_seen": "2026-12-08T21:20:18+00:00",
       "last_changed": "2026-12-18T13:48:04+00:00",
@@ -42,7 +47,7 @@
       ],
       "mode": "listings",
       "name": "AHG Leasing",
-      "status": "watching",
+      "status": "error",
       "url": "https://ahgleasing.com/"
     },
     "bronx-pro-group": {
@@ -84,7 +89,7 @@
     },
     "fifth-avenue-committee": {
       "change_count": 2,
-      "fingerprint": "0ac37469d8d8",
+      "fingerprint": "2c2a5868d5bd",
       "first_seen": "2026-12-08T08:46:30+00:00",
       "last_changed": "2026-12-15T06:34:04+00:00",
       "latest": [
@@ -96,12 +101,13 @@
       ],
       "mode": "listings",
       "name": "Fifth Avenue Committee",
+      "note": "Very little text found. This page may load its listings with JavaScript, which site-watch can't see.",
       "status": "watching",
       "url": "https://fifthave.org/re-rental-availabilities/"
     },
     "housing-partnership": {
       "change_count": 2,
-      "fingerprint": "912dd3072441",
+      "fingerprint": "f5efae1a808f",
       "first_seen": "2026-12-08T08:46:30+00:00",
       "last_changed": "2026-12-16T22:12:57+00:00",
       "latest": [
@@ -127,12 +133,11 @@
     },
     "ibis-portal": {
       "change_count": 0,
-      "error": "HTTPSConnectionPool(host='ibis.powerappsportals.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='ibis.powerappsportals.com', port=443): Failed to resolve 'ibis.powerappsportals.com' ([Errno -2] Name or service not known)\"))",
-      "fingerprint": "1f593c98eab8",
+      "fingerprint": "15f9598f558d",
       "first_seen": "2026-12-08T21:20:18+00:00",
       "mode": "listings",
       "name": "IBIS portal",
-      "status": "error",
+      "status": "watching",
       "url": "https://ibis.powerappsportals.com/"
     },
     "ihr-rentals": {
@@ -172,14 +177,12 @@
       "url": "https://larrismarketing.com/re-rentals"
     },
     "mgny-consulting": {
-      "change_count": 4,
-      "fingerprint": "2eeedcc6f117",
+      "change_count": 5,
+      "fingerprint": "19c265ea7d63",
       "first_seen": "2026-12-08T08:46:30+00:00",
-      "last_changed": "2026-12-23T16:33:32+00:00",
+      "last_changed": "2026-12-23T21:55:17+00:00",
       "latest": [
-        "36 India Street Apartments",
-        "32 India Street, Brooklyn, NY 11222",
-        "$131,898 - $198,510"
+        "2 Units"
       ],
       "mode": "listings",
       "name": "MGNY Consulting",
@@ -248,17 +251,17 @@
       "url": "https://www.settlementhousingfund.org/find-housing/"
     },
     "sjp-ny": {
-      "change_count": 1,
-      "fingerprint": "c3e79ff1b745",
+      "change_count": 2,
+      "fingerprint": "89741342b1ce",
       "first_seen": "2026-12-08T08:46:30+00:00",
-      "last_changed": "2026-12-22T06:38:52+00:00",
+      "last_changed": "2026-12-23T21:55:17+00:00",
       "latest": [
-        "December 21, 2026",
-        "Available Re-Rental Apartment in East Flatbush, Brooklyn"
+        "December 23, 2026",
+        "Available Re-Rental Apartment in Crown Heights, Brooklyn"
       ],
       "mode": "listings",
       "name": "SJP NY",
-      "status": "watching",
+      "status": "new",
       "url": "https://www.sjpny.com/affordable-rerentals"
     },
     "sois-real-estate-consulting": {
