@@ -23,7 +23,7 @@
       ],
       "mode": "listings",
       "name": "Affordable Living NYC (HPD)",
-      "status": "new",
+      "status": "watching",
       "url": "https://sites.google.com/affordablelivingnyc.com/hpd/home"
     },
     "afny": {
@@ -38,7 +38,6 @@
     },
     "ahg-leasing": {
       "change_count": 6,
-      "error": "HTTPSConnectionPool(host='ahgleasing.com', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='ahgleasing.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
       "fingerprint": "b4aa121202f8",
       "first_seen": "2026-12-08T21:20:18+00:00",
       "last_changed": "2026-12-18T13:48:04+00:00",
@@ -47,7 +46,7 @@
       ],
       "mode": "listings",
       "name": "AHG Leasing",
-      "status": "error",
+      "status": "watching",
       "url": "https://ahgleasing.com/"
     },
     "bronx-pro-group": {
@@ -89,7 +88,7 @@
     },
     "fifth-avenue-committee": {
       "change_count": 2,
-      "fingerprint": "2c2a5868d5bd",
+      "fingerprint": "0ac37469d8d8",
       "first_seen": "2026-12-08T08:46:30+00:00",
       "last_changed": "2026-12-15T06:34:04+00:00",
       "latest": [
@@ -101,7 +100,6 @@
       ],
       "mode": "listings",
       "name": "Fifth Avenue Committee",
-      "note": "Very little text found. This page may load its listings with JavaScript, which site-watch can't see.",
       "status": "watching",
       "url": "https://fifthave.org/re-rental-availabilities/"
     },
@@ -186,7 +184,7 @@
       ],
       "mode": "listings",
       "name": "MGNY Consulting",
-      "status": "new",
+      "status": "watching",
       "url": "https://mgnyconsulting.com/listings/"
     },
     "micki-garcia-realty": {
@@ -261,7 +259,7 @@
       ],
       "mode": "listings",
       "name": "SJP NY",
-      "status": "new",
+      "status": "watching",
       "url": "https://www.sjpny.com/affordable-rerentals"
     },
     "sois-real-estate-consulting": {
