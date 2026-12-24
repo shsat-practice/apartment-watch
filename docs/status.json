@@ -10,30 +10,30 @@
       "url": "https://www.acjinternationalrealty.com/affordable-re-rentals"
     },
     "affordable-living-nyc-hpd": {
-      "change_count": 7,
-      "fingerprint": "0022c0d591a2",
+      "change_count": 8,
+      "fingerprint": "0e98694ddc01",
       "first_seen": "2026-12-08T08:46:30+00:00",
-      "last_changed": "2026-12-23T21:55:17+00:00",
+      "last_changed": "2026-12-24T21:58:37+00:00",
       "latest": [
-        "Feel free to reach out with any questions!",
-        "Phone: #929-484-1533, Email: 532neptune@taxsolute.com",
-        "$2,082.80\\",
-        "$76,656.00",
-        "$2,579.32"
+        "Jamaica , NY",
+        "$2,",
+        "108",
+        "$78,240.00"
       ],
       "mode": "listings",
       "name": "Affordable Living NYC (HPD)",
-      "status": "watching",
+      "status": "new",
       "url": "https://sites.google.com/affordablelivingnyc.com/hpd/home"
     },
     "afny": {
       "change_count": 0,
+      "error": "403 Client Error: Forbidden for url: https://afny.org/re-rentals",
       "fingerprint": "01ba4719c80b",
       "first_seen": "2026-12-08T08:46:30+00:00",
       "mode": "listings",
       "name": "AFNY",
       "note": "Very little text found. This page may load its listings with JavaScript, which site-watch can't see.",
-      "status": "watching",
+      "status": "error",
       "url": "https://afny.org/re-rentals"
     },
     "ahg-leasing": {
@@ -121,12 +121,13 @@
     },
     "iafford-ny": {
       "change_count": 0,
+      "error": "403 Client Error: Forbidden for url: https://iaffordny.com/re-rentals",
       "fingerprint": "01ba4719c80b",
       "first_seen": "2026-12-08T08:46:30+00:00",
       "mode": "listings",
       "name": "iAfford NY",
       "note": "Very little text found. This page may load its listings with JavaScript, which site-watch can't see.",
-      "status": "watching",
+      "status": "error",
       "url": "https://iaffordny.com/re-rentals"
     },
     "ibis-portal": {
@@ -188,7 +189,7 @@
       ],
       "mode": "listings",
       "name": "MGNY Consulting",
-      "status": "new",
+      "status": "watching",
       "url": "https://mgnyconsulting.com/listings/"
     },
     "micki-garcia-realty": {
@@ -307,24 +308,22 @@
       ],
       "mode": "listings",
       "name": "Sterling 23",
-      "status": "new",
+      "status": "watching",
       "url": "https://www.sterling23.com/?page=affordable"
     },
     "taxace-ny": {
-      "change_count": 3,
-      "fingerprint": "15d895943342",
+      "change_count": 4,
+      "fingerprint": "a2078978d3e8",
       "first_seen": "2026-12-08T08:46:30+00:00",
-      "last_changed": "2026-12-23T01:20:14+00:00",
+      "last_changed": "2026-12-24T21:58:37+00:00",
       "latest": [
-        "1499 Nostrand Avenue. Unit 2A",
-        "Brooklyn",
-        "Rent: $2,481.01",
-        "Min Income: $94,663 - $198,510",
-        "Rent $2,481.01"
+        "Rent: $2,872",
+        "Min Income: $98,469 - $198,510",
+        "Rent $2,872"
       ],
       "mode": "listings",
       "name": "Taxace NY",
-      "status": "watching",
+      "status": "new",
       "url": "https://www.taxaceny.com/projects-8"
     },
     "tfc": {

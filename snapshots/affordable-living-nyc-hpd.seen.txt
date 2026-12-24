@@ -57,6 +57,7 @@ $175,166.00-$255,840.00
 $175,166.00-$273,520.00
 $190,875.00
 $198,510
+$2,
 $2,082.80
 $2,082.80\
 $2,116.62
@@ -98,6 +99,7 @@ $71,837.14
 $76,656.00
 $77,376.00
 $77,376.00 -
+$78,240.00
 $82,169.83
 $82,393.71
 $84,260.57
@@ -140,6 +142,7 @@ $97,531.20
 1 person
 1-2
 1-3
+108
 1140 Grant Ave.
 12 Rockwell Place & 625 Fulton Street Apartments
 123 Linden Blvd
@@ -282,6 +285,7 @@ INCOME GUIDELINES - Studio, $
 INCOME GUIDELINES - Studio, $2,900
 Initial Lease-Up
 Jamaica
+Jamaica , NY
 Mail the Completed Application To:
 NY
 Need help?
