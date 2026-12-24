@@ -175,16 +175,20 @@
       "url": "https://larrismarketing.com/re-rentals"
     },
     "mgny-consulting": {
-      "change_count": 5,
-      "fingerprint": "19c265ea7d63",
+      "change_count": 6,
+      "fingerprint": "c1cc3e752d50",
       "first_seen": "2026-12-08T08:46:30+00:00",
-      "last_changed": "2026-12-23T21:55:17+00:00",
+      "last_changed": "2026-12-24T17:14:17+00:00",
       "latest": [
-        "2 Units"
+        "24 results",
+        "Manhattan",
+        "517 West 134 Street Apartments",
+        "517 West 134th Street",
+        "$46,891 - $91,620"
       ],
       "mode": "listings",
       "name": "MGNY Consulting",
-      "status": "watching",
+      "status": "new",
       "url": "https://mgnyconsulting.com/listings/"
     },
     "micki-garcia-realty": {
@@ -290,12 +294,20 @@
       "url": "https://stnicksalliance.org/get-help-affordable-housing/"
     },
     "sterling-23": {
-      "change_count": 0,
-      "fingerprint": "9e6cdb9db3c3",
+      "change_count": 1,
+      "fingerprint": "303e3f9e5a01",
       "first_seen": "2026-12-08T08:46:30+00:00",
+      "last_changed": "2026-12-24T17:14:17+00:00",
+      "latest": [
+        "36-08 28th Ave - Astoria, Queens",
+        "36-08 28th Ave, Apt 5D, Astoria, NY 11103",
+        "$2,284.78",
+        "$78,335.00 - $154,440.00",
+        "$78,335.00 - $176,410.00"
+      ],
       "mode": "listings",
       "name": "Sterling 23",
-      "status": "watching",
+      "status": "new",
       "url": "https://www.sterling23.com/?page=affordable"
     },
     "taxace-ny": {

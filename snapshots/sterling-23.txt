@@ -2,6 +2,7 @@ Browse
 Rentals
 Sales
 Commercial
+Affordable Housing
 Our Buildings
 Our Company
 About Us
@@ -27,20 +28,8 @@ The lottery is run in cooperation with Sterling23 and the NYC Department of Hous
 Actual rent may vary based on lease terms. A 3% increase applies for one-year leases commencing on or after October 1, 2025, and on or before September 30, 2026. A 4.5% increase applies for two-year leases commencing on or after October 1, 2025, and on or before September 30, 2026.
 New York City is committed to the principle of inclusivity in all of its neighborhoods, including supporting New Yorkers to reside in neighborhoods of their choice, regardless of their neighborhood of origin and regardless of the neighborhood into which they want to move.
 Available Re-Rental
-RENTED
-1182 Ogden Ave - Highbridge, Bronx
-1182 Ogden Ave, Bronx, NY 10452
-Unit Photos - Apt 6D
-Welcome to 1182 Ogden Avenue, a modern residential building located in the vibrant Highbridge neighborhood of the Bronx. This newly constructed 1-bedroom apartment offers contemporary finishes, plenty of natural light, and a thoughtfully designed layout that makes it a comfortable place to call home.
-The apartment features a spacious bedroom with generous closet space, an open-concept living and dining area, a modern kitchen with stainless steel appliances, and a stylish bathroom with contemporary fixtures. Residents also have access to an elevator, on-site laundry facilities, secure entry, and an on-site superintendent.
-Conveniently located near the 4/B/D trains and multiple bus routes, the apartment provides easy access to Manhattan and surrounding neighborhoods. Shopping, restaurants, parks, and other everyday conveniences are also nearby.
-Elevator
-In-building laundry
-Secure entry
-On-site superintendent
-Parking available for an additional fee
-Pet-friendly, subject to approval
-Near 4/B/D trains
+36-08 28th Ave - Astoria, Queens
+36-08 28th Ave, Apt 5D, Astoria, NY 11103
 Income Requirements
 130% Area Median Income (AMI) Units
 Unit Type
@@ -48,13 +37,13 @@ Monthly Rent
 Household Size
 Annual Household Income Minimum - Maximum
 1 Bed
-$2,308.54
+$2,284.78
 1 Person
-$79,150.00 - $154,440.00
+$78,335.00 - $154,440.00
 2 People
-$79,150.00 - $176,410.00
+$78,335.00 - $176,410.00
 3 People
-$79,150.00 - $198,510.00
+$78,335.00 - $198,510.00
 [1]
 Rent includes cold water. Tenant responsible for electric.
 [2]
@@ -63,8 +52,6 @@ Household size includes everyone who will live with you, including parents and c
 Household earnings include salary, hourly wages, tips, Social Security, child support, and other income. Income guidelines are subject to change.
 [4]
 Minimum income listed may not apply to applicants with Section 8 or other qualifying rental subsidies. Asset limits also apply. Income guidelines are subject to change.
-StreetEasy
-Instagram
 Apply
 Affordable Housing Re-Rental Program
 COMPANY
@@ -108,6 +95,7 @@ Notification
 🔗 Rentals → https://www.sterling23.com/?page=browser&status=2,21&isMLS=1&isCompany=1
 🔗 Sales → https://www.sterling23.com/?page=properties&status=1,11,12&isMLS=1&isCompany=1&isCommercial=1&isResidential=1
 🔗 Commercial → https://www.sterling23.com/?page=properties&isMLS=1&isCommercial=1&status=2
+🔗 Affordable Housing → https://www.sterling23.com/?page=affordable
 🔗 Our Buildings → https://www.sterling23.com/?page=developments
 🔗 About Us → https://www.sterling23.com/?page=about
 🔗 Our Team → https://www.sterling23.com/?page=agents
@@ -121,7 +109,6 @@ Notification
 🔗 Buyer's Guide → https://www.sterling23.com/?page=guides&guide=buyers
 🔗 Seller's Guide → https://www.sterling23.com/?page=guides&guide=sellers
 🔗 Contact Us → https://www.sterling23.com/?page=contact
-🔗 StreetEasy → https://streeteasy.com/building/36_08-28-avenue-astoria/3c?utm_campaign=rental_listing&utm_medium=share&utm_source=web&lstt=lup5v-9opmfLNC34-PUXh3cR_uaH67UuDJqgMYZC0oo9JQIQLO7TrFvCkPKWjuXMhX8yHF0Ez9nRamjW
 🔗 Apply → https://docs.realty.mx/244816489dc4677f910dd739405fb368/CFB78A96-9862-850B-09D36A131A3E1CF8.pdf
 🔗 Rentals → https://www.sterling23.com/?page=resources&sub=renters
 🔗 Buyers → https://www.sterling23.com/?page=resources&sub=buyers

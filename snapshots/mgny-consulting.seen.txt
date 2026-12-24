@@ -10,6 +10,7 @@ $127,132 - $198,510
 $131,898 - $198,510
 $149,040 - $238,160
 $150,000+
+$46,891 - $91,620
 $50,000 - $100,000
 $67,578 - $198,510
 $78,537 - $198,510
@@ -38,6 +39,7 @@ $98,572 - $238,160
 2180 Arthur Avenue, Bronx, NY 10457
 22 results
 23 results
+24 results
 2423 Barker Avenue Apartments
 2423 Barker Avenue Bronx, NY 10467
 2434 Bronx Park E.
@@ -53,6 +55,8 @@ $98,572 - $238,160
 46 Units
 485 East 28th Street
 485 East 28th Street, Brooklyn, NY 11210
+517 West 134 Street Apartments
+517 West 134th Street
 55 Willoughby St, Brooklyn, NY 11201
 A real person answers, right away. All consultations are free, and you engage us only if you want the work handled for you.
 About Us
@@ -73,6 +77,7 @@ House 55 Apartments
 Household Income
 Insights
 Listings
+Manhattan
 Neighborhoods
 New York, NY 10003
 Our Team
@@ -105,6 +110,7 @@ The Bronx
 🔗 320 East Mosholu Parkway South 320 East Mosholu Parkway South, Bronx, NY, 10458 $82,763 - $238,160 1 Unit → https://mgnyconsulting.com/listing/320-east-mosholu-parkway-south/
 🔗 36 India Street Apartments 32 India Street, Brooklyn, NY 11222 $131,898 - $198,510 3 Units → https://mgnyconsulting.com/listing/36-india-street-apartments/
 🔗 485 East 28th Street 485 East 28th Street, Brooklyn, NY 11210 $78,537 - $198,510 1 Unit → https://mgnyconsulting.com/listing/485-east-28th-street/
+🔗 517 West 134 Street Apartments 517 West 134th Street $46,891 - $91,620 1 Unit → https://mgnyconsulting.com/listing/517-west-134-street-apartments/
 🔗 About Us → https://mgnyconsulting.com/about-us/
 🔗 Affordable Housing → https://mgnyconsulting.com/group/affordable-housing-marketing-and-monitoring-services/
 🔗 Careers → https://mgnyconsulting.com/careers/
