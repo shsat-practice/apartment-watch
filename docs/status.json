@@ -36,16 +36,16 @@
       "url": "https://afny.org/re-rentals"
     },
     "ahg-leasing": {
-      "change_count": 6,
-      "fingerprint": "b4aa121202f8",
+      "change_count": 7,
+      "fingerprint": "8cfe7a9f6df8",
       "first_seen": "2026-12-08T21:20:18+00:00",
-      "last_changed": "2026-12-18T13:48:04+00:00",
+      "last_changed": "2026-12-25T17:41:36+00:00",
       "latest": [
-        "December 18, 2026"
+        "December 25, 2026"
       ],
       "mode": "listings",
       "name": "AHG Leasing",
-      "status": "watching",
+      "status": "new",
       "url": "https://ahgleasing.com/"
     },
     "bronx-pro-group": {
@@ -87,7 +87,7 @@
     },
     "fifth-avenue-committee": {
       "change_count": 2,
-      "fingerprint": "0ac37469d8d8",
+      "fingerprint": "2c2a5868d5bd",
       "first_seen": "2026-12-08T08:46:30+00:00",
       "last_changed": "2026-12-15T06:34:04+00:00",
       "latest": [
@@ -99,6 +99,7 @@
       ],
       "mode": "listings",
       "name": "Fifth Avenue Committee",
+      "note": "Very little text found. This page may load its listings with JavaScript, which site-watch can't see.",
       "status": "watching",
       "url": "https://fifthave.org/re-rental-availabilities/"
     },
@@ -310,18 +311,17 @@
       "url": "https://www.sterling23.com/?page=affordable"
     },
     "taxace-ny": {
-      "change_count": 4,
-      "fingerprint": "a2078978d3e8",
+      "change_count": 5,
+      "fingerprint": "1208c9a1b6bc",
       "first_seen": "2026-12-08T08:46:30+00:00",
-      "last_changed": "2026-12-24T21:58:37+00:00",
+      "last_changed": "2026-12-25T17:41:36+00:00",
       "latest": [
-        "Rent: $2,872",
-        "Min Income: $98,469 - $198,510",
-        "Rent $2,872"
+        "1166 Fox Street. Unit 3G",
+        "Utilities: Included in the rent."
       ],
       "mode": "listings",
       "name": "Taxace NY",
-      "status": "watching",
+      "status": "new",
       "url": "https://www.taxaceny.com/projects-8"
     },
     "tfc": {

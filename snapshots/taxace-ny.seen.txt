@@ -1,5 +1,6 @@
 , NY
 1058 Walton Ave. Unit 3C
+1166 Fox Street. Unit 3G
 1309 Findlay Ave. Unit 2B
 1309 Findlay Ave. Unit 4A
 1429 Longfellow Ave. Unit 2D
@@ -125,6 +126,7 @@ Unit Size: Studio
 Use tab to navigate through the menu items.
 Utilities: Included in the Rent
 Utilities: Included in the Rent.
+Utilities: Included in the rent.
 Utilities: Tenant's Responsibility
 Utilities: Tenant's Responsiblity
 Utilities: Tenant's responsibility
@@ -171,6 +173,7 @@ top of page
 🔗 Apply → https://forms.clickup.com/14203750/f/dhev6-30553/C5LG0L2BZE3F9HRV3V
 🔗 Apply → https://forms.clickup.com/14203750/f/dhev6-30733/96YDEGQ3G09VS0LX13
 🔗 Apply → https://forms.clickup.com/14203750/f/dhev6-30793/4H3ATQLQL6BT4D0P5E
+🔗 Apply → https://forms.clickup.com/14203750/f/dhev6-30913/SA7MG325O1IYM0QJR2
 🔗 Apply → https://forms.clickup.com/14203750/f/dhev6-8873/7YBOR67912I9V7B2ED
 🔗 Available Units → https://www.taxaceny.com/projects-8
 🔗 Back to Top → https://www.taxaceny.com/projects-8
