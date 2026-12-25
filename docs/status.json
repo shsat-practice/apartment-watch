@@ -45,7 +45,7 @@
       ],
       "mode": "listings",
       "name": "AHG Leasing",
-      "status": "new",
+      "status": "watching",
       "url": "https://ahgleasing.com/"
     },
     "bronx-pro-group": {
@@ -87,7 +87,7 @@
     },
     "fifth-avenue-committee": {
       "change_count": 2,
-      "fingerprint": "2c2a5868d5bd",
+      "fingerprint": "0ac37469d8d8",
       "first_seen": "2026-12-08T08:46:30+00:00",
       "last_changed": "2026-12-15T06:34:04+00:00",
       "latest": [
@@ -99,24 +99,18 @@
       ],
       "mode": "listings",
       "name": "Fifth Avenue Committee",
-      "note": "Very little text found. This page may load its listings with JavaScript, which site-watch can't see.",
       "status": "watching",
       "url": "https://fifthave.org/re-rental-availabilities/"
     },
     "housing-partnership": {
-      "change_count": 2,
-      "fingerprint": "f5efae1a808f",
+      "change_count": 3,
+      "fingerprint": "7f9ed03e1fe0",
       "first_seen": "2026-12-08T08:46:30+00:00",
-      "last_changed": "2026-12-16T22:12:57+00:00",
-      "latest": [
-        "3",
-        "1",
-        "9",
-        "80%, 130%"
-      ],
+      "last_changed": "2026-12-25T22:48:13+00:00",
+      "latest": [],
       "mode": "listings",
       "name": "Housing Partnership",
-      "status": "watching",
+      "status": "new",
       "url": "https://www.housingpartnership.com/services/current-vacancies"
     },
     "iafford-ny": {
@@ -321,7 +315,7 @@
       ],
       "mode": "listings",
       "name": "Taxace NY",
-      "status": "new",
+      "status": "watching",
       "url": "https://www.taxaceny.com/projects-8"
     },
     "tfc": {
