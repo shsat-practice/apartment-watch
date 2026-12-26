@@ -27,12 +27,13 @@
     },
     "afny": {
       "change_count": 0,
+      "error": "403 Client Error: Forbidden for url: https://afny.org/re-rentals",
       "fingerprint": "01ba4719c80b",
       "first_seen": "2026-12-08T08:46:30+00:00",
       "mode": "listings",
       "name": "AFNY",
       "note": "Very little text found. This page may load its listings with JavaScript, which site-watch can't see.",
-      "status": "watching",
+      "status": "error",
       "url": "https://afny.org/re-rentals"
     },
     "ahg-leasing": {
@@ -87,7 +88,7 @@
     },
     "fifth-avenue-committee": {
       "change_count": 2,
-      "fingerprint": "2c2a5868d5bd",
+      "fingerprint": "0ac37469d8d8",
       "first_seen": "2026-12-08T08:46:30+00:00",
       "last_changed": "2026-12-15T06:34:04+00:00",
       "latest": [
@@ -99,7 +100,6 @@
       ],
       "mode": "listings",
       "name": "Fifth Avenue Committee",
-      "note": "Very little text found. This page may load its listings with JavaScript, which site-watch can't see.",
       "status": "watching",
       "url": "https://fifthave.org/re-rental-availabilities/"
     },
@@ -116,12 +116,13 @@
     },
     "iafford-ny": {
       "change_count": 0,
+      "error": "403 Client Error: Forbidden for url: https://iaffordny.com/re-rentals",
       "fingerprint": "01ba4719c80b",
       "first_seen": "2026-12-08T08:46:30+00:00",
       "mode": "listings",
       "name": "iAfford NY",
       "note": "Very little text found. This page may load its listings with JavaScript, which site-watch can't see.",
-      "status": "watching",
+      "status": "error",
       "url": "https://iaffordny.com/re-rentals"
     },
     "ibis-portal": {
@@ -342,12 +343,11 @@
     },
     "wavecrest-rentals": {
       "change_count": 0,
-      "error": "HTTPSConnectionPool(host='wavecrestrentals.com', port=443): Max retries exceeded with url: /section.php?id=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='wavecrestrentals.com', port=443) at 0x7fe774a57290>, 'Connection to wavecrestrentals.com timed out. (connect timeout=30)'))",
       "fingerprint": "48b4aa3f88a6",
       "first_seen": "2026-12-08T21:20:18+00:00",
       "mode": "listings",
       "name": "Wavecrest Rentals",
-      "status": "error",
+      "status": "watching",
       "url": "https://wavecrestrentals.com/section.php?id=1"
     },
     "your-neighborhood-housing": {
