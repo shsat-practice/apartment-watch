@@ -10,20 +10,19 @@
       "url": "https://www.acjinternationalrealty.com/affordable-re-rentals"
     },
     "affordable-living-nyc-hpd": {
-      "change_count": 9,
-      "fingerprint": "ff3bfe9928ca",
+      "change_count": 10,
+      "fingerprint": "7d32e64e81ee",
       "first_seen": "2026-12-08T08:46:30+00:00",
-      "last_changed": "2026-12-29T01:03:51+00:00",
+      "last_changed": "2026-12-29T22:42:14+00:00",
       "latest": [
-        "733 Lincoln Place Apartments",
-        "Household size: 1 - 5",
-        "INCOME GUIDELINES - 2 BED $4,518",
-        "INCOME GUIDELINES - 1 BED $3,784",
-        "INCOME GUIDELINES - Studio $3,543"
+        "$2,566.14",
+        "1 PERSON $93,947.66 -$154,440.00",
+        "2 PEOPLE $93,947.66 -$176,410.00",
+        "3 PEOPLE $93,947.66 -$198,510.00"
       ],
       "mode": "listings",
       "name": "Affordable Living NYC (HPD)",
-      "status": "watching",
+      "status": "new",
       "url": "https://sites.google.com/affordablelivingnyc.com/hpd/home"
     },
     "afny": {
@@ -197,7 +196,7 @@
     },
     "mns": {
       "change_count": 3,
-      "fingerprint": "9d68f5126876",
+      "fingerprint": "777d23eb923c",
       "first_seen": "2026-12-08T08:46:30+00:00",
       "last_changed": "2026-12-15T06:34:04+00:00",
       "latest": [
@@ -306,17 +305,17 @@
       "url": "https://www.sterling23.com/?page=affordable"
     },
     "taxace-ny": {
-      "change_count": 5,
-      "fingerprint": "1208c9a1b6bc",
+      "change_count": 6,
+      "fingerprint": "0d258b847e4f",
       "first_seen": "2026-12-08T08:46:30+00:00",
-      "last_changed": "2026-12-25T17:41:36+00:00",
+      "last_changed": "2026-12-29T22:42:14+00:00",
       "latest": [
-        "1166 Fox Street. Unit 3G",
-        "Utilities: Included in the rent."
+        "3165 Villa Avenue. Unit 9F",
+        "Min Income: $104,058 - $176,410"
       ],
       "mode": "listings",
       "name": "Taxace NY",
-      "status": "watching",
+      "status": "new",
       "url": "https://www.taxaceny.com/projects-8"
     },
     "tfc": {

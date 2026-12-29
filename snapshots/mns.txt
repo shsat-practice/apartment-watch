@@ -19,10 +19,8 @@ UNITS
 New York City is committed to the principle of inclusivity in all of its neighborhoods, including supporting New Yorkers to reside in neighborhoods of their choice, regardless of their neighborhood of origin and regardless of the neighborhood into which they want to move.
 Availability
 Neighborhood
-Long Island City
 Morris Heights
 Buildings
-36-20 Steinway ST
 1730 Harrison AVE
 Bedrooms
 Studio
@@ -40,20 +38,12 @@ floorplan
 fp
 Video TOUR
 Video
-3D TOUR
-3D
 1730 Harrison AVE
 4N
 •
 1
 1
 $2,653
-36-20 Steinway ST
-432
-•
-2
-1
-$3,369
 No listings match the selected filters.
 I am a Renter
 I am a Buyer
@@ -122,13 +112,6 @@ Thank you for your feedback
 🔗 • → https://www.mns.com/details/240428/rental/morris+heights/bronx
 🔗 1 → https://www.mns.com/details/240428/rental/morris+heights/bronx
 🔗 $2,653 → https://www.mns.com/details/240428/rental/morris+heights/bronx
-🔗 36-20 Steinway ST → https://www.mns.com/details/241052/rental/long+island+city/queens
-🔗 432 → https://www.mns.com/details/241052/rental/long+island+city/queens
-🔗 (link) → https://www.mns.com/details/241052/rental/long+island+city/queens
-🔗 • → https://www.mns.com/details/241052/rental/long+island+city/queens
-🔗 2 → https://www.mns.com/details/241052/rental/long+island+city/queens
-🔗 1 → https://www.mns.com/details/241052/rental/long+island+city/queens
-🔗 $3,369 → https://www.mns.com/details/241052/rental/long+island+city/queens
 🔗 Download PDF file → https://www.mns.com
 🔗 View 3D Tour → https://www.mns.com/affordable_units
 🔗 View Video Tour → https://www.mns.com/affordable_units
