@@ -14,8 +14,11 @@ $108,892.00-$154,440.00
 $108,892.00-$176,410.00
 $108,892.00-$198,510.00
 $111,497.14
+$111,668.57 - $154,440
+$111,668.57 - $176,410
 $112,858.29
 $114,192.69
+$116,322.17
 $117,017.14
 $118,928.23
 $119,314.29
@@ -23,6 +26,10 @@ $122,160.00
 $122,298.00 -$176,410.00
 $122,503 - $154,440
 $122,503 - $176,410
+$123,517.37 - $154,440
+$123,517.37 - $176,410
+$123,517.37 - $198,510
+$126,301.37
 $126,412 - $154,440
 $126,412 - $176,410
 $131,142.86
@@ -36,6 +43,10 @@ $135,360 - $154,440
 $135,360 - $176,410
 $135,360 - $198,510
 $141,737.14
+$145,062.86 - $176,410
+$145,062.86 - $198,510
+$145,062.86 - $220,480
+$145,062.86 - $238,160
 $148,500.00.
 $151,440.00-$176,410.00
 $151,440.00-$198,510.00
@@ -80,12 +91,17 @@ $255,840.00
 $273,520.00
 $291,070.00
 $3,047.74
+$3,069.00
 $3,072.62
 $3,149.70
 $3,188.74
 $3,193.00
+$3,204.73
+$3,350.59
+$3,403.79
 $3,495
 $3,661.00
+$3,835.00
 $3000
 $308,750.00
 $4,250
@@ -124,6 +140,7 @@ $97,531.20
 -$122,160.00
 -$154,440.00
 -$176,410.00
+-$198,510
 -$198,510.00
 -$95,040.00
 -3
@@ -179,6 +196,7 @@ $97,531.20
 244
 260 Knickerbocker Ave.
 2667 Fulton St.
+2680 Creston Ave.
 3
 3 BED, $4,900
 3 PEOPLE
@@ -219,6 +237,7 @@ $97,531.20
 540 Fulton St.
 595
 597 Grand Ave.
+598 Eagle Ave.
 6
 6 PEOPLE
 6 PEOPLE $167,588.57 -$198,510.00
@@ -226,10 +245,12 @@ $97,531.20
 668 Bushwick Ave.
 67 Herkimer
 670 Flushing Avenue, Suite 316
+69 Adams St.
 7
 7 PEOPLE
 7 PEOPLE $167,588.57 -$198,510.00
 733 Lincoln Place
+733 Lincoln Place Apartments
 8
 9
 909 Atlantic Ave.
@@ -243,6 +264,7 @@ Available!
 BED,
 Below are affordable housing opportunities currently being marketed by Tax Solute in coordination with HPD-approved Marketing Agents. Applicants are processed on a
 Bronx
+Bronx,
 Bronx, NY
 Brooklyn
 Brooklyn , NY
@@ -267,6 +289,7 @@ Google Maps
 Household size:
 Household size: 1
 Household size: 1 -
+Household size: 1 - 5
 Household size: 1-
 Household size: 1-2
 Household size: 1-3
@@ -275,12 +298,18 @@ Household size: 3-7
 How to Apply for Affordable Housing;
 INCOME GUIDELINES
 INCOME GUIDELINES -
+INCOME GUIDELINES - 1 BED
 INCOME GUIDELINES - 1 BED $3
+INCOME GUIDELINES - 1 BED $3,784
 INCOME GUIDELINES - 1 BED, $3,
+INCOME GUIDELINES - 2 BED
 INCOME GUIDELINES - 2 BED $
+INCOME GUIDELINES - 2 BED $4,518
 INCOME GUIDELINES - 2 BED,
 INCOME GUIDELINES - 2 BED, $4,
+INCOME GUIDELINES - Studio
 INCOME GUIDELINES - Studio $3
+INCOME GUIDELINES - Studio $3,543
 INCOME GUIDELINES - Studio, $
 INCOME GUIDELINES - Studio, $2,900
 Initial Lease-Up
@@ -354,14 +383,17 @@ studio
 vailable!
 📝
 🔗 (link) → https://sites.google.com/affordablelivingnyc.com/hpd/home
+🔗 Download application - 1 BED → https://drive.google.com/file/d/1BoMc12wafiGWxOTsDWiDqymwppF8H35u/view
 🔗 Download application - 1 BED → https://drive.google.com/file/d/1Os9RIVrwmcRRCCgqdNke6KVeNaA4L3hN/view
 🔗 Download application - 1 BED → https://drive.google.com/file/d/1WmHdRBv22N8QaFErkTHbNjD28OsTq0eW/view
 🔗 Download application - 1 BED → https://drive.google.com/file/d/1eNt0VrPUaBOBgUr7A6lQ37Ht-VmPVPuE/view?usp=sharing
 🔗 Download application - 2 BED → https://drive.google.com/file/d/1ITl_-lKQimsrwsNbT6p6nk8xoRdIXkXU/view?usp=sharing
 🔗 Download application - 2 BED → https://drive.google.com/file/d/1MBFFcpKCtBucBgo56jUKkVmpXmgr8bcQ/view
+🔗 Download application - 2 BED → https://drive.google.com/file/d/1OFeiT0rB5fiIFZO6A3HOmP_3QpZDn16a/view
 🔗 Download application - 2 BED → https://drive.google.com/file/d/1QVBIEdECQXPzf6idk42QwVCCPSMBWRKa/view
 🔗 Download application - 2 BED → https://drive.google.com/file/d/1lzlry2UWHsmlJSVuetKURZUK-XOHq1dy/view
 🔗 Download application - 3 BED → https://drive.google.com/file/d/18NHfhYcjjBjenAGqUWJp5BuszsyPtM_g/view?usp=sharing
+🔗 Download application - Studio → https://drive.google.com/file/d/16pdZyHBsOGOF3j1In0uOXw08NbnLo2tN/view
 🔗 Download application - Studio → https://drive.google.com/file/d/1MPrc6dvZ0yJOO6SWVHUfjPCmlr0NiTp4/view
 🔗 Download application - Studio → https://drive.google.com/file/d/1PYJgDTLOtLgcJ0_iNhU63154jmumS_ZU/view
 🔗 Download application - Studio → https://drive.google.com/file/d/1zB_O4LK4uTeDkelMBCOsAJsHW5kGKoEH/view?usp=sharing
@@ -375,6 +407,7 @@ vailable!
 🔗 Download application → https://drive.google.com/file/d/1LSX4vX2AkorCcZAUlaLi0cwVPHVh5XyT/view
 🔗 Download application → https://drive.google.com/file/d/1MKfuFYvwID69P1K5jMFoW0v3dV03e_mS/view
 🔗 Download application → https://drive.google.com/file/d/1O6vuOqMnjnvanAmNTmP8pCsecEyfPi2J/view
+🔗 Download application → https://drive.google.com/file/d/1PNiac0pDTERmd_Ezsy56I9kzHpeSgpDu/view
 🔗 Download application → https://drive.google.com/file/d/1RNsHUgFuKzWoCfgxbMX9PzI1gM1AdrZy/view
 🔗 Download application → https://drive.google.com/file/d/1TEcKzoBxTFjTlvT71SjvC5epN_m42p7T/view
 🔗 Download application → https://drive.google.com/file/d/1TwXqRHRBsg5HGvCd5cZihjRAweo9OgkQ/view

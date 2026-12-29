@@ -10,19 +10,20 @@
       "url": "https://www.acjinternationalrealty.com/affordable-re-rentals"
     },
     "affordable-living-nyc-hpd": {
-      "change_count": 8,
-      "fingerprint": "0e98694ddc01",
+      "change_count": 9,
+      "fingerprint": "ff3bfe9928ca",
       "first_seen": "2026-12-08T08:46:30+00:00",
-      "last_changed": "2026-12-24T21:58:37+00:00",
+      "last_changed": "2026-12-29T01:03:51+00:00",
       "latest": [
-        "Jamaica , NY",
-        "$2,",
-        "108",
-        "$78,240.00"
+        "733 Lincoln Place Apartments",
+        "Household size: 1 - 5",
+        "INCOME GUIDELINES - 2 BED $4,518",
+        "INCOME GUIDELINES - 1 BED $3,784",
+        "INCOME GUIDELINES - Studio $3,543"
       ],
       "mode": "listings",
       "name": "Affordable Living NYC (HPD)",
-      "status": "watching",
+      "status": "new",
       "url": "https://sites.google.com/affordablelivingnyc.com/hpd/home"
     },
     "afny": {
@@ -170,7 +171,7 @@
     },
     "mgny-consulting": {
       "change_count": 6,
-      "fingerprint": "19c265ea7d63",
+      "fingerprint": "df7ed5612b9b",
       "first_seen": "2026-12-08T08:46:30+00:00",
       "last_changed": "2026-12-24T17:14:17+00:00",
       "latest": [
