@@ -10,19 +10,20 @@
       "url": "https://www.acjinternationalrealty.com/affordable-re-rentals"
     },
     "affordable-living-nyc-hpd": {
-      "change_count": 10,
-      "fingerprint": "7d32e64e81ee",
+      "change_count": 11,
+      "fingerprint": "ed050aa82039",
       "first_seen": "2026-12-08T08:46:30+00:00",
-      "last_changed": "2026-12-29T22:42:14+00:00",
+      "last_changed": "2026-12-30T19:27:43+00:00",
       "latest": [
-        "$2,566.14",
-        "1 PERSON $93,947.66 -$154,440.00",
-        "2 PEOPLE $93,947.66 -$176,410.00",
-        "3 PEOPLE $93,947.66 -$198,510.00"
+        "$2147.48",
+        "$80,210.74",
+        "Available Again",
+        "1068 Fulton St.",
+        "$2,001.22"
       ],
       "mode": "listings",
       "name": "Affordable Living NYC (HPD)",
-      "status": "watching",
+      "status": "new",
       "url": "https://sites.google.com/affordablelivingnyc.com/hpd/home"
     },
     "afny": {
