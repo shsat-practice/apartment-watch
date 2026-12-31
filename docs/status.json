@@ -67,11 +67,12 @@
     },
     "clinton-management": {
       "change_count": 0,
+      "error": "HTTPSConnectionPool(host='www.clintonmanagement.com', port=443): Read timed out. (read timeout=30)",
       "fingerprint": "b605faa8ac8a",
       "first_seen": "2026-12-08T08:46:30+00:00",
       "mode": "listings",
       "name": "Clinton Management",
-      "status": "watching",
+      "status": "error",
       "url": "https://www.clintonmanagement.com/availabilities/affordable/"
     },
     "east-village-homes-rentcafe": {
@@ -171,7 +172,7 @@
     },
     "mgny-consulting": {
       "change_count": 6,
-      "fingerprint": "df7ed5612b9b",
+      "fingerprint": "66503ab2a032",
       "first_seen": "2026-12-08T08:46:30+00:00",
       "last_changed": "2026-12-24T17:14:17+00:00",
       "latest": [
