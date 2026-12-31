@@ -47,15 +47,15 @@ Utilities: Tenant's responsibility
 Elevator Building: Yes
 Min Income: $98,469 - $198,510
 Rent $2,872
-1464 Watson Ave. Unit 107
+1464 Watson Ave. Unit 410
 Bronx, NY
 Apply
-Unit Size: 2-bedroom
-Rent: $3,238
+Unit Size: 1-bedroom
+Rent: $2,998
 Utilities: Tenant's Responsibility
 Elevator Building: Yes
-Min Income: $111,018- $238,160
-Rent $3,238
+Min Income: $102,789- $198,510
+Rent $2,998
 972 Bushwick Avenue. Unit 7A
 Brooklyn, NY
 Apply
@@ -115,7 +115,7 @@ bottom of page
 🔗 Apply → https://forms.clickup.com/14203750/f/dhev6-30913/SA7MG325O1IYM0QJR2
 🔗 Apply → https://forms.clickup.com/14203750/f/dhev6-28693/6F9KWT6V30SHSCZ24L
 🔗 Apply → https://forms.clickup.com/14203750/f/dhev6-30793/4H3ATQLQL6BT4D0P5E
-🔗 Apply → https://forms.clickup.com/14203750/f/dhev6-30073/VO9HWQDYYV5T2NN7PG
+🔗 Apply → https://forms.clickup.com/14203750/f/dhev6-32213/NCUW1VECUI7JI9V4W0
 🔗 Apply → https://forms.clickup.com/14203750/f/dhev6-23433/L9ZM1AJEP2YXVMOIQL
 🔗 Apply → https://forms.clickup.com/14203750/f/dhev6-21653/WUSCVUGYV4OZYTQYOM
 🔗 Apply → https://forms.clickup.com/14203750/f/dhev6-21853/V8XBMLA6SOP1KYUM95

@@ -11,7 +11,7 @@
     },
     "affordable-living-nyc-hpd": {
       "change_count": 11,
-      "fingerprint": "ed050aa82039",
+      "fingerprint": "14ecf8db658c",
       "first_seen": "2026-12-08T08:46:30+00:00",
       "last_changed": "2026-12-30T19:27:43+00:00",
       "latest": [
@@ -23,7 +23,7 @@
       ],
       "mode": "listings",
       "name": "Affordable Living NYC (HPD)",
-      "status": "new",
+      "status": "watching",
       "url": "https://sites.google.com/affordablelivingnyc.com/hpd/home"
     },
     "afny": {
@@ -38,6 +38,7 @@
     },
     "ahg-leasing": {
       "change_count": 7,
+      "error": "HTTPSConnectionPool(host='ahgleasing.com', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='ahgleasing.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
       "fingerprint": "8cfe7a9f6df8",
       "first_seen": "2026-12-08T21:20:18+00:00",
       "last_changed": "2026-12-25T17:41:36+00:00",
@@ -46,7 +47,7 @@
       ],
       "mode": "listings",
       "name": "AHG Leasing",
-      "status": "watching",
+      "status": "error",
       "url": "https://ahgleasing.com/"
     },
     "bronx-pro-group": {
@@ -88,7 +89,7 @@
     },
     "fifth-avenue-committee": {
       "change_count": 2,
-      "fingerprint": "0ac37469d8d8",
+      "fingerprint": "2c2a5868d5bd",
       "first_seen": "2026-12-08T08:46:30+00:00",
       "last_changed": "2026-12-15T06:34:04+00:00",
       "latest": [
@@ -100,6 +101,7 @@
       ],
       "mode": "listings",
       "name": "Fifth Avenue Committee",
+      "note": "Very little text found. This page may load its listings with JavaScript, which site-watch can't see.",
       "status": "watching",
       "url": "https://fifthave.org/re-rental-availabilities/"
     },
@@ -306,17 +308,16 @@
       "url": "https://www.sterling23.com/?page=affordable"
     },
     "taxace-ny": {
-      "change_count": 6,
-      "fingerprint": "0d258b847e4f",
+      "change_count": 7,
+      "fingerprint": "284d64576a16",
       "first_seen": "2026-12-08T08:46:30+00:00",
-      "last_changed": "2026-12-29T22:42:14+00:00",
+      "last_changed": "2026-12-31T01:00:21+00:00",
       "latest": [
-        "3165 Villa Avenue. Unit 9F",
-        "Min Income: $104,058 - $176,410"
+        "1464 Watson Ave. Unit 410"
       ],
       "mode": "listings",
       "name": "Taxace NY",
-      "status": "watching",
+      "status": "new",
       "url": "https://www.taxaceny.com/projects-8"
     },
     "tfc": {
