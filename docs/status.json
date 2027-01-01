@@ -66,12 +66,16 @@
       "url": "https://cgmrcompliance.com/housing-opportunities"
     },
     "clinton-management": {
-      "change_count": 0,
-      "fingerprint": "b605faa8ac8a",
+      "change_count": 1,
+      "fingerprint": "1826b98c8049",
       "first_seen": "2026-12-08T08:46:30+00:00",
+      "last_changed": "2027-01-01T03:46:14+00:00",
+      "latest": [
+        "© 2027 Clinton Management. All Rights Reserved."
+      ],
       "mode": "listings",
       "name": "Clinton Management",
-      "status": "watching",
+      "status": "new",
       "url": "https://www.clintonmanagement.com/availabilities/affordable/"
     },
     "east-village-homes-rentcafe": {
@@ -88,7 +92,7 @@
     },
     "fifth-avenue-committee": {
       "change_count": 2,
-      "fingerprint": "2c2a5868d5bd",
+      "fingerprint": "0ac37469d8d8",
       "first_seen": "2026-12-08T08:46:30+00:00",
       "last_changed": "2026-12-15T06:34:04+00:00",
       "latest": [
@@ -100,19 +104,20 @@
       ],
       "mode": "listings",
       "name": "Fifth Avenue Committee",
-      "note": "Very little text found. This page may load its listings with JavaScript, which site-watch can't see.",
       "status": "watching",
       "url": "https://fifthave.org/re-rental-availabilities/"
     },
     "housing-partnership": {
-      "change_count": 3,
-      "fingerprint": "7f9ed03e1fe0",
+      "change_count": 4,
+      "fingerprint": "84b6859824d9",
       "first_seen": "2026-12-08T08:46:30+00:00",
-      "last_changed": "2026-12-25T22:48:13+00:00",
-      "latest": [],
+      "last_changed": "2027-01-01T03:46:14+00:00",
+      "latest": [
+        "2027"
+      ],
       "mode": "listings",
       "name": "Housing Partnership",
-      "status": "watching",
+      "status": "new",
       "url": "https://www.housingpartnership.com/services/current-vacancies"
     },
     "iafford-ny": {
@@ -126,12 +131,16 @@
       "url": "https://iaffordny.com/re-rentals"
     },
     "ibis-portal": {
-      "change_count": 0,
-      "fingerprint": "15f9598f558d",
+      "change_count": 1,
+      "fingerprint": "f47079cd94f4",
       "first_seen": "2026-12-08T21:20:18+00:00",
+      "last_changed": "2027-01-01T03:46:14+00:00",
+      "latest": [
+        "2027"
+      ],
       "mode": "listings",
       "name": "IBIS portal",
-      "status": "watching",
+      "status": "new",
       "url": "https://ibis.powerappsportals.com/"
     },
     "ihr-rentals": {
@@ -236,16 +245,16 @@
       "url": "https://riseboro.org/housing/woodlawn-senior-living/"
     },
     "settlement-housing-fund": {
-      "change_count": 1,
-      "fingerprint": "21b1af73b0f2",
+      "change_count": 2,
+      "fingerprint": "91d9306a7a3f",
       "first_seen": "2026-12-08T08:46:30+00:00",
-      "last_changed": "2026-12-17T16:30:11+00:00",
+      "last_changed": "2027-01-01T03:46:14+00:00",
       "latest": [
-        "Senior Team"
+        "©2027 Settlement Housing Fund"
       ],
       "mode": "listings",
       "name": "Settlement Housing Fund",
-      "status": "watching",
+      "status": "new",
       "url": "https://www.settlementhousingfund.org/find-housing/"
     },
     "sjp-ny": {
@@ -316,7 +325,7 @@
       ],
       "mode": "listings",
       "name": "Taxace NY",
-      "status": "new",
+      "status": "watching",
       "url": "https://www.taxaceny.com/projects-8"
     },
     "tfc": {
@@ -342,12 +351,11 @@
     },
     "wavecrest-rentals": {
       "change_count": 0,
-      "error": "HTTPSConnectionPool(host='wavecrestrentals.com', port=443): Max retries exceeded with url: /section.php?id=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='wavecrestrentals.com', port=443) at 0x7f8a6994f8f0>, 'Connection to wavecrestrentals.com timed out. (connect timeout=30)'))",
       "fingerprint": "48b4aa3f88a6",
       "first_seen": "2026-12-08T21:20:18+00:00",
       "mode": "listings",
       "name": "Wavecrest Rentals",
-      "status": "error",
+      "status": "watching",
       "url": "https://wavecrestrentals.com/section.php?id=1"
     },
     "your-neighborhood-housing": {
