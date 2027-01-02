@@ -221,11 +221,12 @@
     },
     "mutual-housing-ny": {
       "change_count": 0,
+      "error": "403 Client Error: Forbidden for url: https://www.mutualhousingny.org/affordable-re-rental-units",
       "fingerprint": "aec4841a4086",
       "first_seen": "2026-12-08T08:46:30+00:00",
       "mode": "listings",
       "name": "Mutual Housing NY",
-      "status": "watching",
+      "status": "error",
       "url": "https://www.mutualhousingny.org/affordable-re-rental-units"
     },
     "reside-new-york": {
